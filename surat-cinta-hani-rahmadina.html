@@ -1,0 +1,1322 @@
+<!doctype html>
+<html lang="id">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#712d43">
+  <title>Untuk Hani Rahmadina — Surat Cinta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root{--wine:#712d43;--deep:#562238;--rose:#ae526d;--pink:#f0c5ce;--blush:#fff0ef;--paper:#fffaf4;--ink:#4e2935}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--blush) url('_assets/MAHc33FVXKA/1') center/cover no-repeat;color:var(--ink);font-family:"DM Sans",sans-serif}
+    button{font-family:"DM Sans",sans-serif}
+    a{color:inherit;text-decoration:none}
+    button,a{-webkit-tap-highlight-color:transparent}
+    button:focus-visible,a:focus-visible{outline:3px solid #a53660;outline-offset:5px}
+    [hidden]{display:none!important}
+    .opening{min-height:100svh;position:relative;display:grid;place-items:center;overflow:hidden;background:radial-gradient(circle at 50% 45%,#a64962,#4a102a 75%);padding:24px;isolation:isolate}
+    .opening:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at center,transparent 15%,#31091d80 100%);pointer-events:none}
+    .flower-scene{position:absolute;inset:0;z-index:1;overflow:hidden;cursor:pointer;background:#671d37}
+    .flower-base{position:absolute;inset:-4%;background:url("https://images.pexels.com/photos/7185246/pexels-photo-7185246.jpeg") center/cover;animation:baseBreeze 9s ease-in-out infinite alternate;filter:saturate(1.15)}
+    .flower-piece{position:absolute;width:var(--size);height:var(--size);left:var(--x);top:var(--y);border-radius:48% 52% 45% 55%;background-image:url("https://images.pexels.com/photos/7185246/pexels-photo-7185246.jpeg");background-size:var(--zoom) auto;background-position:var(--crop);box-shadow:0 10px 30px #31091d4d;animation:sway var(--speed) ease-in-out infinite alternate;animation-delay:var(--delay);transform-origin:50% 80%;filter:saturate(1.12)}
+    .flower-piece:nth-child(3n){border-radius:55% 45% 53% 47%;filter:brightness(1.12) saturate(1.2)}
+    .flower-piece:nth-child(4n){filter:brightness(.84) saturate(1.25)}
+    @keyframes sway{from{transform:translate3d(-8px,5px,0) rotate(-5deg) scale(.98)}to{transform:translate3d(12px,-10px,0) rotate(6deg) scale(1.04)}}
+    @keyframes baseBreeze{from{transform:scale(1.07) translate(-1%,0)}to{transform:scale(1.1) translate(1%,-1%)}}
+    @keyframes petalsFall{to{transform:translate3d(var(--drift),110vh,0) rotate(65deg);opacity:0}}
+    .opening.falling .flower-piece{animation:petalsFall 1.55s ease-in var(--fall-delay) forwards}
+    .opening.falling .flower-base{animation:baseFall 1.7s ease-in .12s forwards}
+    @keyframes baseFall{to{transform:translateY(110vh);opacity:0}}
+    .opening.cleared .flower-scene{visibility:hidden;pointer-events:none}
+    .flower-cover{position:absolute;inset:0;border:0;width:100%;cursor:pointer;color:white;background:transparent;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;text-align:center;padding:24px;z-index:2}
+    .flower-cover strong{font-family:"Playfair Display",serif;font-size:clamp(38px,8vw,82px);font-weight:400;font-style:italic;text-shadow:0 3px 24px #30111c}
+    .flower-cover span{font-size:12px;letter-spacing:.17em;text-transform:uppercase;font-weight:700;background:#51182fe8;padding:15px 22px;border:1px solid #ffe1e3a8;border-radius:99px;box-shadow:0 10px 35px #2c081b77}
+    .flower-cover:focus-visible,.skip-intro:focus-visible{outline:3px solid white;outline-offset:-7px}
+    .skip-intro{position:absolute;z-index:8;right:20px;top:20px;border:1px solid #fff9;background:#51182fe8;color:white;border-radius:99px;padding:11px 17px;cursor:pointer;font-size:12px;font-weight:700}
+    .opening.falling .flower-cover{pointer-events:none;opacity:0;transition:opacity .35s}
+    .opening.cleared .flower-cover{visibility:hidden}
+    .envelope-stage{position:relative;z-index:2;text-align:center;opacity:0;transform:translateY(25px);transition:opacity .8s ease,transform .8s ease;pointer-events:none;width:100%;display:flex;align-items:center;flex-direction:column}
+    .opening.cleared .envelope-stage{opacity:1;transform:none;pointer-events:auto}
+    .envelope-stage h2{font-family:"Playfair Display",serif;font-style:italic;font-weight:400;font-size:clamp(38px,7vw,76px);color:#fff7ec;margin:0 0 25px;text-shadow:0 4px 18px #2c0619}
+    .envelope-stage p{font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:#ffe6e9;font-weight:700;margin:25px 0 0}
+    .envelope{width:min(390px,82vw);height:clamp(190px,51vw,255px);background:#f8f0df;border:1px solid #d9c3a8;box-shadow:0 25px 65px #27081599;position:relative;cursor:pointer;overflow:hidden;display:grid;place-items:end center;padding:0 0 22px;color:var(--wine);transition:transform .5s,box-shadow .5s;border-radius:3px}
+    .envelope:hover{transform:translateY(-6px);box-shadow:0 32px 70px #270815bb}
+    .envelope:before{content:"";position:absolute;inset:0;background:#e8dac4;clip-path:polygon(0 0,100% 0,50% 60%);filter:drop-shadow(0 3px 3px #9d6670);transform-origin:top;transition:transform .75s ease}
+    .envelope:after{content:"";position:absolute;inset:0;background:#fff8e9;clip-path:polygon(0 100%,50% 47%,100% 100%)}
+    .opening.unsealing .envelope:before{transform:rotateX(170deg)}
+    .opening.unsealing .envelope{transform:translateY(-15px) scale(1.04);opacity:0;transition:transform .8s,opacity .8s .2s}
+    .seal{position:absolute;top:45%;left:50%;transform:translate(-50%,-50%);z-index:1;width:54px;height:54px;border-radius:46% 54% 52% 48%;display:grid;place-items:center;background:#872c43;color:#fff0ef;font-family:"Playfair Display",serif;font-size:26px;box-shadow:0 3px 10px #77354c77;border:3px double #e6a5a2;transition:opacity .3s}
+    .opening.unsealing .seal{opacity:0}
+    .envelope-label{position:relative;z-index:1;font-family:"Playfair Display",serif;font-style:italic;font-size:19px}
+    .envelope-bloom{position:absolute;width:100px;height:100px;border-radius:50%;background:url("https://images.pexels.com/photos/7185246/pexels-photo-7185246.jpeg") center/cover;box-shadow:0 8px 20px #25071588;pointer-events:none}
+    .bloom-one{top:23%;left:calc(50% + min(175px,35vw));transform:rotate(20deg)}
+    .bloom-two{bottom:12%;right:calc(50% + min(165px,32vw));width:75px;height:75px;filter:brightness(1.2)}
+    @media(max-width:500px){.bloom-one{width:70px;height:70px;left:auto;right:3%;top:28%}.bloom-two{right:auto;left:4%;bottom:16%;width:58px;height:58px}.flower-cover strong{font-size:42px}}
+    .anniversary-slide{min-height:100svh;position:relative;isolation:isolate;display:grid;place-items:center;overflow:hidden;background:#4e2035;color:#fff;text-align:center;padding:42px 22px}
+    .anniversary-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;z-index:-2}
+    .anniversary-slide:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#5618326b 0%,#712d4354 45%,#3c0d248a 100%)}
+    .anniversary-content{width:min(100%,900px);padding:28px 12px;text-shadow:0 3px 22px #260916}
+    .anniversary-content h1{font-family:"Playfair Display",serif;font-style:italic;font-weight:400;font-size:clamp(58px,11vw,128px);line-height:1.08;margin:0 0 42px;letter-spacing:-.04em}
+    .heart-button{border:0;background:transparent;color:#ff8ca9;cursor:pointer;display:inline-grid;place-items:center;padding:12px;filter:drop-shadow(0 7px 15px #270617);transition:transform .3s ease,color .3s ease}
+    .heart-button svg{width:clamp(76px,14vw,115px);height:clamp(76px,14vw,115px);fill:currentColor;stroke:#ffe0e8;stroke-width:1.4}
+    .heart-button:hover{transform:scale(1.12);color:#ffb1c5}
+    .heart-button:focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:50%}
+    .heart-button.loved{animation:heartBloom .65s ease both}
+    @keyframes heartBloom{50%{transform:scale(1.32);filter:drop-shadow(0 0 32px #ffc2d2)}}
+    .heart-caption{font-size:clamp(11px,2vw,14px);letter-spacing:.2em;font-weight:700;margin:18px 0 0;color:#fff4f5}
+    @media(max-width:600px){.anniversary-photo{object-position:50% center}.anniversary-content h1{font-size:clamp(50px,14vw,76px);margin-bottom:32px}.anniversary-slide:before{background:linear-gradient(180deg,#56183278,#712d435c 45%,#3c0d2494)}}
+    .page{animation:pageEnter .9s both;background:var(--blush)}
+    @keyframes pageEnter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+    .nav{min-height:70px;max-width:1160px;padding:16px 24px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-family:"Playfair Display",serif;font-style:italic;font-size:20px;color:var(--wine)}
+    .navlinks{display:flex;gap:18px;font-size:12px;font-weight:700;color:var(--wine)}
+    .navlinks a:hover,.back:hover{text-decoration:underline}
+    .hero{text-align:center;padding:82px 24px 105px;background:linear-gradient(#fff5f2e8,#fff0efed),url("https://images.pexels.com/photos/14191710/pexels-photo-14191710.jpeg") center/cover}
+    .eyebrow,.kicker{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--rose)}
+    h1,h2,h3,p{overflow-wrap:break-word}
+    h1,h2,h3{font-family:"Playfair Display",serif}
+    .hero h1{font-size:clamp(48px,9vw,96px);line-height:1.08;font-weight:400;font-style:italic;color:var(--wine);margin:15px 0 21px}
+    .hero h1 span{display:block}
+    .hero-lead{font-family:"Playfair Display",serif;font-size:clamp(20px,3vw,27px);line-height:1.65;max-width:760px;margin:0 auto 28px}
+    .dates{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+    .dates span{border:1px solid #ca91a0;background:#fffaf5bd;border-radius:99px;padding:10px 16px;font-size:12px;color:var(--wine);font-weight:700}
+    .section{padding:85px 22px;scroll-margin-top:20px}
+    .wrap{max-width:1050px;margin:auto}
+    .section-title{font-size:clamp(35px,6vw,58px);font-weight:400;line-height:1.18;margin:12px 0 24px;color:var(--wine)}
+    .center{text-align:center}
+    .letter{max-width:790px;margin:auto;background:var(--paper);padding:clamp(28px,6vw,70px);border:1px solid #dfbac0;box-shadow:14px 15px 0 #e7bec7,0 27px 65px #812d4b22;position:relative}
+    .letter:before{content:"";position:absolute;inset:13px;border:1px solid #d8b4b8;pointer-events:none}
+    .letter h3{font-size:29px;font-weight:400;font-style:italic;color:var(--wine);margin:25px 0 13px}
+    .letter p{font-size:15px;line-height:1.95;margin:0 0 18px}
+    .letter .sign{font-family:"Playfair Display",serif;font-style:italic;color:var(--rose);font-size:22px;margin-top:27px}
+    .choices{background:var(--deep);color:white}
+    .choices .section-title{color:white}
+    .choices .kicker{color:#f5bdca}
+    .choice-intro{line-height:1.8;color:#f5dfe4;max-width:600px;margin:0 auto 38px}
+    .choice-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .choice{min-height:188px;border:1px solid #ffffff55;background:linear-gradient(140deg,#a95370,#6c304b);border-radius:18px;padding:25px;color:white;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;transition:transform .25s,background .25s}
+    .choice:hover{transform:translateY(-5px);background:linear-gradient(140deg,#bc6881,#76344e)}
+    .choice svg{width:30px;height:30px;stroke-width:1.5}
+    .choice strong{font-family:"Playfair Display",serif;font-size:25px;font-weight:400}
+    .choice small{font-size:12px;color:#f7dfe5}
+    .choices .choice-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2.5vw,30px);align-items:end}
+    .choices .choice{min-height:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;display:flex;align-items:center;justify-content:flex-start;gap:9px;text-align:center;color:#fff;transform:none}
+    .choices .choice:hover{background:none;transform:translateY(-7px)}
+    .choices .choice:focus-visible{outline:3px solid #fff;outline-offset:7px;border-radius:12px}
+    .choice-image{display:block;width:100%;height:clamp(145px,20vw,260px);object-fit:cover;clip-path:ellipse(48% 48% at 50% 50%);filter:drop-shadow(0 12px 18px #1f0711aa);transition:transform .25s ease,filter .25s ease}
+    .choices .choice:hover .choice-image,.choices .choice:focus-visible .choice-image{transform:scale(1.045);filter:brightness(1.13) drop-shadow(0 14px 20px #1f0711aa)}
+    .choices .choice strong{font-size:clamp(19px,2vw,25px);line-height:1.25}
+    .choices .choice small{font-size:12px;color:#f7dfe5}
+    @media(max-width:700px){.choices .choice-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}.choice-image{height:clamp(150px,35vw,245px)}}
+    @media(max-width:420px){.choices .choice{padding:0;min-height:0}.choices .choice strong{font-size:19px}.choice-image{height:42vw}}
+    @media(prefers-reduced-motion:reduce){.choice-image{transition:none}}
+    .detail{position:relative}
+    .detail .wrap{position:relative}
+    .detail-intro{max-width:700px;line-height:1.9;font-size:16px;margin:0 0 32px}
+    .flowers{background:linear-gradient(110deg,#fff4f0ed,#fff4f0f2),url("https://images.pexels.com/photos/5218716/pexels-photo-5218716.jpeg") center/cover}
+    .rings{background:#f9ede8}
+    .rings:before{content:"";position:absolute;right:5%;top:55px;width:220px;height:220px;border:12px double #d8ae72;border-radius:50%;opacity:.2;pointer-events:none}
+    .portraits{background:linear-gradient(140deg,#f2d8d8,#fff7ee)}
+    .music{background:#eee3ce;color:#682445;padding:54px 22px 80px;overflow:hidden}
+    .music .section-title,.music .kicker{color:#682445}
+    .music .wrap{max-width:1160px}
+    .scrap-heading{font-family:"DM Sans",sans-serif;font-size:clamp(30px,5.4vw,69px);font-weight:700;line-height:1;letter-spacing:-.055em;margin:14px 0 0;max-width:730px;color:#82234d}
+    .scrap-script{font-family:"Playfair Display",serif;font-style:italic;font-weight:400;font-size:clamp(52px,9vw,112px);line-height:.85;margin:0 0 15px 55px;color:#922751;transform:rotate(-7deg);position:relative;z-index:3}
+    .scrap-board{position:relative;min-height:590px;margin-top:-10px}
+    .vinyl{position:absolute;width:min(48vw,485px);aspect-ratio:1;left:26%;top:32px;border-radius:50%;background:repeating-radial-gradient(circle at center,#131313 0 2px,#202020 3px 4px,#0b0b0b 5px 7px);box-shadow:0 17px 35px #34231966,inset 0 0 0 6px #171717,inset 0 0 28px #7775;display:grid;place-items:center;animation:recordSpin 5s linear infinite;animation-play-state:paused;z-index:1}
+    .vinyl.is-playing{animation-play-state:running}
+    .vinyl:before{content:"";position:absolute;inset:10%;border-radius:50%;background:conic-gradient(transparent,#ffffff14,transparent 35%,#ffffff10,transparent 65%);pointer-events:none}
+    .vinyl-label{width:31%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(circle,#ad563a 0 4px,#81371f 5px 7px,#b65b36 8px 11px);border:2px solid #c47551;display:grid;place-items:center;color:#fff0dc;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(11px,2vw,23px);text-align:center;box-shadow:inset 0 0 0 14px #8f3d28}
+    .vinyl-label:after{content:"";position:absolute;width:8px;height:8px;border-radius:50%;background:#ded3bf;border:2px solid #271b17}
+    @keyframes recordSpin{to{transform:rotate(360deg)}}
+    .scrap-photo{position:absolute;z-index:2;background:#fffaf2;padding:9px 9px 30px;box-shadow:3px 9px 18px #3d25345c;transform:rotate(var(--angle));width:170px}
+    .scrap-photo:before{content:"";position:absolute;width:65px;height:19px;background:#c68e9a9c;top:-12px;left:50%;transform:translateX(-50%) rotate(-5deg)}
+    .scrap-photo input{position:absolute;opacity:0;width:1px;height:1px}
+    .scrap-photo label{display:grid;place-items:center;gap:8px;aspect-ratio:1;background:#e5c9c9;color:#713d4a;text-align:center;cursor:pointer;padding:12px;font-size:12px;font-weight:700;border:1px dashed #a86778;overflow:hidden}
+    .scrap-photo label svg{width:25px;height:25px}
+    .scrap-photo label img{width:100%;height:100%;object-fit:cover;grid-area:1/1}
+    .scrap-photo label:has(img){padding:0;border:0}
+    .scrap-photo label:focus-within{outline:3px solid #982c59;outline-offset:4px}
+    .scrap-photo.one{left:1%;top:65px;--angle:-8deg}.scrap-photo.two{right:3%;top:4px;--angle:7deg}.scrap-photo.three{right:0;top:245px;--angle:-9deg}
+    .scrap-flower{position:absolute;z-index:3;left:13%;top:310px;font-size:125px;line-height:1;color:#fff8e9;text-shadow:0 3px 12px #a37378;pointer-events:none}
+    .player{position:absolute;z-index:4;left:32%;right:10%;bottom:10px;background:#76500d;color:#fff9e8;border-radius:12px;padding:18px 20px;box-shadow:0 12px 24px #42301955;display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 17px;align-items:center}
+    .player button{border:0;border-radius:50%;background:#fff8e9;color:#76500d;width:48px;height:48px;display:grid;place-items:center;cursor:pointer}
+    .player button:disabled{opacity:.55;cursor:not-allowed}
+    .player button svg{width:22px;height:22px}
+    .track-info{min-width:0}.track-info strong,.track-info span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.track-info strong{font-size:15px}.track-info span{font-size:12px;opacity:.8;margin-top:3px}
+    .track-progress{grid-column:1/-1;display:flex;align-items:center;gap:9px;font-size:11px}
+    .track-progress input{flex:1;min-width:0;accent-color:#f7d29a;cursor:pointer}
+    .upload-row{margin:28px auto 0;max-width:620px;text-align:center}.upload-row label{display:inline-flex;align-items:center;gap:8px;background:#812b50;color:white;border-radius:99px;padding:12px 19px;font-size:13px;font-weight:700;cursor:pointer}.upload-row label:focus-within{outline:3px solid #812b50;outline-offset:4px}.upload-row input{width:1px;height:1px;opacity:0;position:absolute}.upload-row p{font-size:12px;line-height:1.6;color:#724b55}
+    .scrap-nav{display:flex;justify-content:space-between;gap:15px;margin-top:45px;font-size:13px;font-weight:700}.scrap-nav a{display:inline-flex;align-items:center;gap:8px;text-decoration:underline;text-underline-offset:4px}
+    @media(max-width:700px){.music{padding:48px 18px 65px}.scrap-script{margin-left:24px}.scrap-board{min-height:680px}.vinyl{width:min(76vw,390px);left:12%;top:105px}.scrap-photo{width:31%;padding:6px 6px 17px}.scrap-photo.one{left:0;top:20px}.scrap-photo.two{right:0;top:10px}.scrap-photo.three{right:0;top:345px}.scrap-photo label{font-size:10px;padding:5px}.scrap-flower{left:0;top:360px;font-size:75px}.player{left:3%;right:3%;bottom:30px;padding:15px}.scrap-nav{margin-top:20px}}
+    @media(prefers-reduced-motion:reduce){.vinyl.is-playing{animation:none}}
+    .music .quote{color:#682445}
+    .locket-slide{position:relative;isolation:isolate;min-height:100svh;overflow:hidden;background:linear-gradient(#60001955,#40000b77),url("https://images.pexels.com/photos/7185246/pexels-photo-7185246.jpeg") center/cover,#69091d;color:#fff;padding:65px 22px 40px;text-align:center;scroll-margin-top:0}
+    .locket-slide:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at center,#a5103040,#250008aa);z-index:-1}
+    .locket-inner{position:relative;z-index:2;max-width:1050px;margin:auto}
+    .locket-title{font-family:"Playfair Display",serif;font-style:italic;font-weight:400;font-size:clamp(52px,9vw,112px);line-height:1.1;margin:0 0 18px;text-shadow:0 5px 8px #28000c,0 0 25px #2b001c;letter-spacing:-.045em}
+    .locket-subtitle{font-size:13px;letter-spacing:.13em;text-transform:uppercase;color:#ffe2df;margin:0 0 25px;text-shadow:0 2px 7px #35000c}
+    .lockets{display:flex;justify-content:center;align-items:flex-start;gap:clamp(12px,4vw,60px);flex-wrap:wrap;padding-top:35px}
+    .locket-card{width:min(42vw,330px);min-width:235px;position:relative}
+    .locket-chain{position:absolute;bottom:calc(100% - 15px);left:50%;width:6px;height:65px;transform:translateX(-50%);border-radius:6px;background:linear-gradient(90deg,#45444b,#fff,#9699a0,#44434b);box-shadow:0 2px 7px #180009}
+    .locket-chain:after{content:"";position:absolute;bottom:-10px;left:-7px;width:20px;height:20px;border:5px solid #c9cbd1;border-radius:50%;box-shadow:0 2px 6px #26000b}
+    .locket-frame{position:relative;width:100%;aspect-ratio:1/1.04;padding:16px;filter:drop-shadow(0 14px 12px #170006a8)}
+    .locket-metal,.locket-rim,.locket-center{position:absolute;clip-path:url(#locket-heart-clip)}
+    .locket-metal{inset:0;background:linear-gradient(125deg,#44434b 4%,#f9fbff 20%,#8b8d95 32%,#fff 43%,#595861 59%,#e5e5e9 74%,#33313a 94%)}
+    .locket-rim{inset:10px;background:linear-gradient(145deg,#343039,#fff 25%,#66646b 52%,#fafaff 77%,#343039)}
+    .locket-center{inset:20px;background:#471625;display:grid;place-items:center;overflow:hidden}
+    .locket-center img{width:100%;height:100%;object-fit:cover;display:block;object-position:50% 34%}.locket-center img[hidden]{display:none}#locket-image-2{object-position:50% 27%}
+    .locket-placeholder{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(18px,2.5vw,25px);padding:25px 32px;text-shadow:0 2px 8px #1d000e}
+    .locket-placeholder svg{display:block;margin:0 auto 8px;width:28px;height:28px}
+    .locket-card h3{font-weight:400;font-style:italic;font-size:25px;margin:8px 0 12px;text-shadow:0 2px 6px #230009}
+    .locket-controls{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
+    .locket-controls button{background:#fff4eedf;border:1px solid #fff;color:#5c1630;border-radius:99px;padding:10px 16px;font-size:12px;font-weight:700;cursor:pointer}
+    .locket-controls button:hover{background:white}.locket-controls button:focus-visible,.locket-nav a:focus-visible{outline:3px solid white;outline-offset:3px}
+    .locket-controls button:disabled{opacity:.55;cursor:not-allowed}
+    .locket-input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+    .locket-status{font-size:12px;min-height:20px;margin:10px 0;color:#fff4ee}
+    .locket-nav{display:flex;justify-content:space-between;gap:15px;margin:45px auto 0;max-width:850px;font-size:13px;font-weight:700;text-shadow:0 2px 6px #26000c}.locket-nav a{text-decoration:underline;text-underline-offset:4px}
+    .rising-petals{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:1}.rising-petals span{position:absolute;bottom:-35px;left:var(--left);width:var(--size);height:calc(var(--size)*.72);background:radial-gradient(ellipse at 35% 30%,#ff6373,#bb092c 55%,#650019);border-radius:80% 15% 80% 18%;box-shadow:inset 2px 2px 7px #ffb0ae77,0 3px 10px #39000a88;opacity:0;animation:petalRise var(--duration) ease-in-out var(--delay) infinite;animation-play-state:paused}
+    .locket-slide.petals-active .rising-petals span{animation-play-state:running}
+    @keyframes petalRise{0%{transform:translate3d(0,0,0) rotate(5deg);opacity:0}12%{opacity:.9}85%{opacity:.75}100%{transform:translate3d(var(--drift),-110vh,0) rotate(245deg);opacity:0}}
+    @media(max-width:600px){.locket-slide{padding:50px 14px 32px}.locket-title{font-size:clamp(49px,12vw,75px)}.lockets{gap:40px;padding-top:45px}.locket-card{width:min(82vw,315px)}.locket-nav{margin-top:30px;flex-wrap:wrap;justify-content:center}}
+    @media(prefers-reduced-motion:reduce){.rising-petals span{animation:none!important}}
+    .calendar-slide{min-height:100svh;padding:70px 22px 38px;color:#fff4ee;position:relative;isolation:isolate;background:radial-gradient(circle at 85% 12%,#813a4a55,transparent 36%),repeating-linear-gradient(35deg,#ffffff05 0 1px,transparent 1px 7px),#420f25;scroll-margin-top:0;overflow:hidden}
+    .calendar-slide:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.35;background:radial-gradient(circle at 10% 80%,#b36370 0 1px,transparent 2px) 0 0/23px 29px}
+    .calendar-inner{max-width:1020px;margin:auto}.calendar-kicker{text-align:center;letter-spacing:.25em;text-transform:uppercase;font-size:11px;color:#f4c4c8}.calendar-slide h2{text-align:center;font-size:clamp(43px,7vw,75px);font-weight:400;font-style:italic;margin:8px 0 35px}.calendar-board{display:grid;grid-template-columns:minmax(210px,.75fr) minmax(290px,1fr);align-items:center;gap:clamp(26px,6vw,85px);position:relative}.calendar-board:after{content:"♥";position:absolute;top:-25px;left:45%;color:#d05d74;font-size:55px;transform:rotate(-17deg);text-shadow:0 5px 9px #240613;pointer-events:none}
+    .memory-strip{display:grid;gap:13px;transform:rotate(-5deg);padding:12px;background:#f8f3e9;box-shadow:14px 20px 0 #27101e88,0 22px 45px #1c0718}.memory-frame{position:relative;min-width:0}.memory-window{height:clamp(130px,15vw,170px);background:#e8d9d2;display:grid;place-items:center;overflow:hidden;color:#704457;text-align:center;border:1px dashed #b9949b}.memory-window img{width:100%;height:100%;object-fit:cover;display:block;object-position:center 42%}.memory-window [hidden],.memory-window:has(img[src]) .memory-empty{display:none!important}.memory-empty{font-family:"Playfair Display",serif;font-style:italic;font-size:19px;padding:12px}.memory-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 2px 0;color:#592b3c;font-size:11px;font-weight:700}.memory-actions button{border:0;background:transparent;color:#672943;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-weight:700;padding:5px}.memory-actions button:disabled{opacity:.45;cursor:not-allowed}.memory-input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.memory-status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+    .calendar-paper{position:relative;color:#492b36;background:#fffaf4;padding:clamp(25px,5vw,55px);box-shadow:0 24px 55px #1e071988;transform:rotate(4deg);border:1px solid #e9d9d1}.calendar-paper:before{content:"";position:absolute;inset:12px;border:1px solid #e9d9d1;pointer-events:none}.calendar-paper:after{content:"✿";position:absolute;right:-19px;bottom:-28px;font-size:70px;color:#c4687d;text-shadow:0 5px 9px #290915}.calendar-flourish{display:block;text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:24px;color:#a65d73}.calendar-paper h3{text-align:center;font-size:clamp(40px,6vw,65px);font-style:italic;font-weight:400;margin:4px 0 15px}.calendar-note{text-align:center;font-size:12px;color:#785663;margin:0 0 18px}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:clamp(3px,.8vw,9px)}.calendar-day{aspect-ratio:1;border:0;border-radius:50%;background:transparent;color:#553442;cursor:pointer;font-family:"DM Sans",sans-serif;font-size:clamp(12px,1.7vw,17px);position:relative}.calendar-day:hover{background:#f7e3e6}.calendar-day[aria-pressed="true"]{background:#a8395b;color:white;font-weight:700;box-shadow:0 3px 10px #a8395b55}.calendar-day[data-day="6"]:after{content:"♥";position:absolute;top:-6px;right:-2px;font-size:13px;color:#d34969}.calendar-day[aria-pressed="true"]:after{color:#a8395b}.calendar-day:focus-visible,.memory-actions button:focus-visible{outline:3px solid #d95880;outline-offset:2px}.calendar-selection{text-align:center;min-height:22px;color:#8e3c58;font-family:"Playfair Display",serif;font-style:italic;margin:19px 0 0}.calendar-nav{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:60px;font-size:13px;font-weight:700}.calendar-nav a{text-decoration:underline;text-underline-offset:4px}.calendar-nav a:focus-visible{outline-color:#fff}
+    .calendar-main-date{text-align:center;font-family:"Playfair Display",serif;font-size:clamp(20px,3vw,30px);font-weight:700;color:#923b5a;margin:-8px 0 8px}.calendar-romantic-note{text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(15px,2vw,19px);line-height:1.5;color:#77445a;margin:22px auto 0;max-width:390px}.calendar-weekday{text-align:center;font-size:10px;font-weight:700;color:#86586b;padding:4px 0 8px}.calendar-day[data-day="6"]{background:#a8395b;color:#fff;font-weight:700;box-shadow:0 3px 10px #a8395b55}.calendar-day[data-day="6"]:after{content:"♥";color:#d34969;text-shadow:0 1px 2px #fff;top:-9px;right:-4px;font-size:19px}.calendar-day[data-day="6"][aria-pressed="true"]:after{color:#d34969}
+    @media(max-width:700px){.calendar-slide{padding:48px 18px 35px}.calendar-board{grid-template-columns:1fr;gap:42px;max-width:490px;margin:auto}.memory-strip{width:min(80%,330px);margin:auto;transform:rotate(-3deg)}.memory-window{height:150px}.calendar-paper{transform:rotate(2deg)}.calendar-board:after{left:auto;right:5%;top:37%;font-size:40px}.calendar-nav{margin-top:45px}}
+    .reasons-slide{min-height:100svh;padding:68px 22px 38px;background:#e8ddca;color:#682445;position:relative;overflow:hidden;scroll-margin-top:0;background-image:radial-gradient(#8d65551a 1px,transparent 1px);background-size:18px 18px}
+    .reasons-inner{max-width:1120px;margin:auto;position:relative}.reasons-kicker{text-align:center;font-size:11px;letter-spacing:.25em;text-transform:uppercase;font-weight:700;margin:0 0 10px}.reasons-title{text-align:center;font-family:"DM Sans",sans-serif;font-size:clamp(34px,5.6vw,70px);line-height:1.04;letter-spacing:-.055em;color:#81234b;margin:0 auto 35px;max-width:1000px;font-weight:700}.reasons-board{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,390px) minmax(0,1fr);gap:clamp(12px,2.4vw,32px);align-items:center}.reasons-list{list-style:none;padding:0;margin:0;display:grid;gap:19px}.reason-note{position:relative;background:#fffaf0;padding:16px 18px 16px 47px;box-shadow:4px 6px 0 #8c37502b,0 7px 17px #4e29351a;border:1px solid #d7b9aa;font-size:clamp(12px,1.3vw,15px);line-height:1.5;font-weight:600;min-height:76px;display:flex;align-items:center}.reason-note:nth-child(even){transform:rotate(1.5deg)}.reason-note:nth-child(odd){transform:rotate(-1deg)}.reason-note:before{content:attr(data-number);position:absolute;left:13px;top:14px;font-family:"Playfair Display",serif;font-style:italic;font-size:24px;color:#a54263}.reason-note:after{content:"";position:absolute;width:55px;height:12px;top:-7px;left:38%;background:#c88c9b96;transform:rotate(-5deg)}.cat-polaroid{position:relative;background:#fffaf1;padding:15px 15px 40px;box-shadow:10px 17px 0 #9b526039,0 20px 40px #4b2c3733;transform:rotate(-3deg);margin:15px 4px}.cat-polaroid:before{content:"";position:absolute;width:85px;height:20px;top:-13px;left:36%;background:#c88c9bbd;transform:rotate(7deg);z-index:2}.cat-art{display:block;width:100%;height:auto;background:#e7c9ba;border:1px solid #d5aead}.cat-caption{text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:22px;margin:14px 0 0;color:#842b4e}.reasons-sticker{position:absolute;right:-10px;bottom:14px;font-size:58px;transform:rotate(17deg);color:#af4d6c;text-shadow:2px 3px #fff7ee}.reasons-nav{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:55px;font-size:13px;font-weight:700}.reasons-nav a{text-decoration:underline;text-underline-offset:4px}.reasons-nav a:focus-visible{outline:3px solid #81234b;outline-offset:5px}
+    @media(max-width:850px){.reasons-board{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.cat-polaroid{grid-column:1/-1;grid-row:1;width:min(76%,350px);justify-self:center;margin:0 0 25px}.reasons-list{gap:15px}}@media(max-width:550px){.reasons-slide{padding:52px 16px 32px}.reasons-title{margin-bottom:26px}.reasons-board{gap:10px}.cat-polaroid{width:min(82%,300px)}.reason-note{padding:34px 10px 12px;min-height:110px;font-size:12px;align-items:flex-start}.reason-note:before{left:11px;top:5px;font-size:21px}.reason-note:after{width:38px;left:48%}.reasons-list{gap:12px}.reasons-nav{margin-top:40px}}
+    img.cat-art{aspect-ratio:4/5;object-fit:cover;transform-origin:50% 80%;animation:central-cat-sway 5s ease-in-out infinite alternate}.cat-art-original{display:none}
+    @keyframes central-cat-sway{from{transform:translateY(2px) rotate(-1deg)}to{transform:translateY(-5px) rotate(1deg)}}
+    @media(prefers-reduced-motion:reduce){.cat-art{animation:none;transform:none}}
+    .reason-ten{padding-right:82px}.reason-ten-cat{position:absolute;right:9px;bottom:3px;width:64px;height:66px;filter:drop-shadow(2px 5px 3px #58334455);animation:cat-float 4s ease-in-out infinite;transform-origin:50% 85%;pointer-events:none}.reason-ten-cat .cat-tail{position:absolute;width:26px;height:33px;right:-5px;bottom:5px;border:9px solid #a56c58;border-left:0;border-bottom:0;border-radius:0 90% 0 0;transform:rotate(22deg);animation:cat-tail-sway 4s ease-in-out infinite}.reason-ten-cat .cat-body{position:absolute;bottom:0;left:11px;width:45px;height:39px;border-radius:48% 48% 42% 42%;background:radial-gradient(circle at 30% 17%,#f8dabb,#ce9576 55%,#845245 100%);box-shadow:inset -5px -5px 8px #70443d66,inset 3px 3px 6px #fff6df99}.reason-ten-cat .cat-ear{position:absolute;top:3px;width:23px;height:26px;background:linear-gradient(125deg,#f9debe,#a56858 85%);border-radius:4px 85% 15% 15%;box-shadow:inset -3px -2px 5px #794d4877}.reason-ten-cat .cat-ear.left{left:11px;transform:rotate(-19deg)}.reason-ten-cat .cat-ear.right{right:8px;transform:scaleX(-1) rotate(-19deg)}.reason-ten-cat .cat-ear:after{content:"";position:absolute;inset:7px 5px 4px;background:#d98891;border-radius:50% 80% 20% 30%;opacity:.8}.reason-ten-cat .cat-head{position:absolute;top:12px;left:7px;width:54px;height:43px;border-radius:48% 48% 46% 46%;background:radial-gradient(circle at 29% 20%,#fff1d7,#dfaa88 52%,#9b6354 100%);box-shadow:inset -5px -6px 8px #74483f77,inset 3px 3px 5px #fff8e3aa}.reason-ten-cat .cat-eye{position:absolute;top:17px;width:6px;height:9px;background:#30252b;border-radius:50%;box-shadow:1px 1px 2px #563f3c}.reason-ten-cat .cat-eye:after{content:"";position:absolute;left:1px;top:1px;width:2px;height:3px;border-radius:50%;background:#fff}.reason-ten-cat .cat-eye.left{left:15px}.reason-ten-cat .cat-eye.right{right:15px}.reason-ten-cat .cat-muzzle{position:absolute;top:27px;left:17px;width:20px;height:11px;border-radius:50%;background:radial-gradient(circle at 40% 15%,#fff8e8,#f0d4bb);box-shadow:0 1px 2px #714a3e55}.reason-ten-cat .cat-muzzle:after{content:"♥";position:absolute;left:7px;top:-5px;color:#995365;font-size:9px}.reason-ten-cat .cat-heart{position:absolute;right:-4px;top:-8px;color:#bc466d;font-size:17px;text-shadow:1px 2px 2px #6f344877;animation:cat-heartbeat 4s ease-in-out infinite}@keyframes cat-float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(3deg)}}@keyframes cat-tail-sway{0%,100%{transform:rotate(12deg)}50%{transform:rotate(34deg)}}@keyframes cat-heartbeat{0%,100%{transform:scale(.9);opacity:.75}50%{transform:scale(1.2);opacity:1}}@media(max-width:550px){.reason-ten{padding-right:68px}.reason-ten-cat{right:2px;transform:scale(.85);transform-origin:bottom right}}@media(prefers-reduced-motion:reduce){.reason-ten-cat,.reason-ten-cat .cat-tail,.reason-ten-cat .cat-heart{animation:none}}
+    .ornament{font-family:"Playfair Display",serif;letter-spacing:.22em;color:#ad7990;margin-bottom:15px}
+    .media-box{border:2px dashed #ad7587;background:#fffaf6b8;border-radius:14px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;gap:10px;color:var(--wine)}
+    .media-box svg{width:30px;height:30px;stroke-width:1.4}
+    .media-box strong{font-size:14px}
+    .media-box small{font-size:12px;opacity:.75}
+    .video-box{width:100%;aspect-ratio:16/9;min-height:220px;margin:30px 0}
+    .detail .video-box{position:relative;overflow:hidden}.detail .video-box video{width:100%;height:100%;object-fit:contain;background:#402431;border-radius:12px}.detail-upload-actions{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;margin:-15px 0 25px}.detail-photo-actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:10px}.detail-upload-actions button,.detail-photo-actions button{border:1px solid #ae7890;background:#fffaf5;color:var(--wine);border-radius:99px;padding:9px 14px;font:700 12px "DM Sans",sans-serif;cursor:pointer}.detail-upload-actions button:first-of-type,.detail-photo-actions button:first-of-type{background:var(--wine);color:#fff}.detail-upload-actions button:disabled,.detail-photo-actions button:disabled{opacity:.5;cursor:not-allowed}.detail-upload-actions button:focus-visible,.detail-photo-actions button:focus-visible{outline:3px solid #a53660;outline-offset:3px}.detail-file-input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.detail-upload-status{width:100%;text-align:center;font-size:12px;color:var(--wine);margin:0;min-height:18px}.detail-photo-actions .detail-upload-status{font-size:11px}.detail .photo-card .media-box img{width:100%;height:100%;object-fit:cover}.detail .photo-card .media-box{overflow:hidden}
+    .music-box{min-height:190px;background:#fff5f1;color:var(--wine)}
+    .quote{font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(20px,3vw,28px);line-height:1.65;max-width:820px;margin:32px auto;color:var(--wine)}
+    .music .quote{color:white}
+    .photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+    .photo-card{background:#fffaf5;padding:10px 10px 15px;box-shadow:0 8px 26px #6330461c}
+    .photo-card .media-box{aspect-ratio:4/4.1;width:100%;background:#f6dfe1}
+    #flower-photos .media-box{padding:0;overflow:hidden}
+    #flower-photos .media-box img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%;border-radius:12px}
+    #ring-photos .photo-card:first-child .media-box{padding:0;overflow:hidden}
+    #ring-photos .photo-card:first-child .media-box img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%;border-radius:12px}
+    #ring-photos .photo-card:nth-child(2) .media-box{padding:0;overflow:hidden}
+    #ring-photos .photo-card:nth-child(2) .media-box img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 42%;border-radius:12px}
+    #flower-photo-1{object-fit:contain!important;object-position:center center!important;background:#f6dfe1}
+    #portrait-photos .photo-card:nth-child(-n+4) .media-box{padding:0;overflow:hidden}
+    #portrait-photos .photo-card:nth-child(-n+4) .media-box img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;border-radius:12px}
+    #portrait-photos .photo-card:nth-child(5) .media-box,#portrait-photos .photo-card:nth-child(6) .media-box{padding:0;overflow:hidden}
+    #portrait-photos .photo-card:nth-child(5) .media-box img,#portrait-photos .photo-card:nth-child(6) .media-box img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;border-radius:12px}
+    .photo-card p{text-align:center;font-family:"Playfair Display",serif;font-style:italic;margin:12px 0 0;color:var(--wine)}
+    .music .photo-card{background:#fff4f1}
+    .back{display:inline-flex;gap:8px;align-items:center;margin-top:42px;font-size:13px;font-weight:700;color:var(--wine)}
+    .back svg{width:17px;height:17px}
+    .music .back{color:white}
+    .keepsake-slide{min-height:100svh;padding:64px 22px 40px;background:radial-gradient(circle at 12% 18%,#fff8f0 0,transparent 36%),repeating-linear-gradient(0deg,#784e4610 0 1px,transparent 1px 5px),linear-gradient(135deg,#e5bfc2,#f5e8dc 52%,#d6a8af);color:#693448;overflow:hidden;scroll-margin-top:0}.keepsake-inner{max-width:1100px;margin:auto}.keepsake-kicker{text-align:center;text-transform:uppercase;letter-spacing:.24em;font-size:11px;font-weight:700}.keepsake-title{text-align:center;font-size:clamp(42px,7vw,76px);font-style:italic;font-weight:400;margin:8px 0 34px}.keepsake-board{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;background:linear-gradient(115deg,#fff7e9,#efddcf 65%,#f9eadc);padding:clamp(18px,4vw,42px);clip-path:polygon(0 0.7%,3% 0.2%,7% 0.8%,12% 0.1%,17% 0.7%,23% 0.2%,29% 0.8%,35% 0.1%,41% 0.7%,48% 0.2%,54% 0.8%,61% 0.1%,68% 0.7%,75% 0.2%,82% 0.8%,89% 0.1%,95% 0.7%,100% 0.2%,99.5% 8%,100% 17%,99.5% 26%,100% 35%,99.5% 45%,100% 55%,99.5% 66%,100% 77%,99.5% 88%,100% 99.5%,94% 99%,88% 99.7%,81% 99%,74% 99.8%,66% 99%,58% 99.7%,50% 99%,42% 99.8%,34% 99%,26% 99.7%,18% 99%,10% 99.8%,4% 99%,0 99.5%,.5% 88%,0 77%,.5% 66%,0 55%,.5% 44%,0 33%,.5% 22%,0 11%);box-shadow:none;filter:drop-shadow(0 20px 30px #63364a44);transform:rotate(-1deg)}.keepsake-board:before{content:'♡  forever & always  ♡';position:absolute;right:10%;top:-18px;background:#dba5af;color:#743c51;padding:8px 20px;transform:rotate(5deg);font:italic 17px 'Playfair Display',serif}.keepsake-board:after{content:"";position:absolute;inset:10px;z-index:0;pointer-events:none;border:1px solid #bd9a8b55;background:repeating-linear-gradient(110deg,transparent 0 18px,#946f6610 19px 20px);clip-path:polygon(0 1%,15% 0,35% 1%,55% 0,75% 1%,100% 0,99% 100%,78% 99%,55% 100%,32% 99%,0 100%)}.keepsake-board>*{position:relative;z-index:1}.keepsake-paper{background:#fffaf1;padding:22px;box-shadow:5px 8px 18px #6d43503b;transform:rotate(-2deg)}.keepsake-paper h3,.keepsake-video h3{font-size:25px;font-style:italic;font-weight:400;margin:0 0 10px}.keepsake-paper p,.keepsake-video p{font-size:13px;line-height:1.6}.scratch-frame{position:relative;aspect-ratio:4/3;background:#efd6d5;border:10px solid #fff;box-shadow:0 5px 18px #62384938;overflow:hidden;margin:16px 0}.scratch-frame img{display:block;width:100%;height:100%;object-fit:cover;opacity:.5;transition:opacity .8s}.scratch-frame.revealing img{opacity:1}.scratch-empty{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;font-family:'Playfair Display',serif;font-style:italic}.scratch-empty[hidden]{display:none}.scratch-frame canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}.keepsake-actions{display:flex;flex-wrap:wrap;gap:8px}.keepsake-actions button,.keepsake-video button{background:#873c58;color:white;border:0;border-radius:99px;padding:10px 15px;cursor:pointer;font-size:12px;font-weight:700}.keepsake-actions button:disabled{opacity:.45;cursor:not-allowed}.keepsake-slide input{font-family:'DM Sans',sans-serif}.keepsake-file{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.keepsake-status{min-height:20px;color:#754357}.keepsake-side{display:grid;gap:20px}.bouquet-card{position:relative;height:310px;display:grid;place-items:center;background:#f3ddd9;border:9px solid #fffaf2;box-shadow:7px 9px 20px #63384931;transform:rotate(3deg);overflow:hidden}.bouquet-rose{display:block;width:100%;height:100%;object-fit:cover;object-position:center;transform-origin:50% 85%;animation:bouquetSway 5s ease-in-out infinite alternate}.bouquet-card svg{position:absolute;bottom:0;left:0;width:100%;height:100%;pointer-events:none;overflow:visible}.bouquet-ribbon{transform-box:fill-box;transform-origin:center;animation:bouquetSway 3.7s ease-in-out infinite alternate-reverse}@keyframes bouquetSway{from{transform:rotate(-2deg) translateX(-2px)}to{transform:rotate(2deg) translateX(3px)}}.keepsake-video{background:#fffaf1;padding:20px;box-shadow:5px 8px 18px #6d43503b;transform:rotate(2deg)}.keepsake-video label{display:block;font-weight:700;font-size:12px;margin:12px 0 6px}.keepsake-video input{width:100%;padding:11px;border:1px solid #bb8e9b;border-radius:7px;background:#fff;color:#693448}.keepsake-video button{margin-top:10px}.youtube-preview{margin-top:14px;aspect-ratio:16/9;background:#edd5d9;display:grid;place-items:center;text-align:center;overflow:hidden}.youtube-preview img{width:100%;height:100%;object-fit:cover;grid-area:1/1}.youtube-preview a{grid-area:1/1;z-index:1;background:#873c58;color:white;padding:12px 18px;border-radius:99px;font-weight:700;font-size:13px}.keepsake-nav{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:35px;font-size:13px;font-weight:700}.keepsake-nav a{text-decoration:underline;text-underline-offset:4px}.keepsake-slide :is(button,input,canvas,a):focus-visible{outline:3px solid #8d3156;outline-offset:3px}@media(max-width:750px){.keepsake-board{grid-template-columns:1fr;transform:none}.keepsake-paper,.bouquet-card,.keepsake-video{transform:none}.bouquet-card{height:250px}.keepsake-slide{padding:52px 15px 35px}}@media(prefers-reduced-motion:reduce){.bouquet-rose,.bouquet-ribbon{animation:none}.scratch-frame img{transition:none}}
+    .birthday-slide{min-height:100svh;position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(circle at 50% 10%,#76263f 0%,#4a1028 58%,#30091c 100%);padding:clamp(55px,8vw,105px) 18px 38px;color:#442735;scroll-margin-top:0}
+    .birthday-slide:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.25;background:radial-gradient(circle,#f5c5cc 1px,transparent 1.5px) 0 0/32px 32px;pointer-events:none}
+    .birthday-inner{max-width:900px;margin:auto;position:relative}
+    .birthday-floral{position:absolute;z-index:2;top:-50px;left:-30px;width:230px;height:130px;pointer-events:none;filter:drop-shadow(0 7px 8px #26071555)}
+    .birthday-floral svg{width:100%;height:100%}
+    .birthday-paper{position:relative;background:#fffaf5;padding:clamp(35px,8vw,82px) clamp(26px,9vw,100px) clamp(32px,6vw,65px);box-shadow:0 26px 65px #1d071b9c;clip-path:polygon(0 1%,3% .5%,7% 1.3%,11% .4%,16% 1%,21% .2%,27% 1%,33% .4%,39% 1.1%,45% .2%,51% 1%,57% .3%,63% 1%,69% .2%,75% 1%,81% .3%,88% 1.1%,94% .3%,100% 1%,99.4% 9%,100% 18%,99.3% 28%,100% 39%,99.4% 50%,100% 61%,99.3% 73%,100% 84%,99.4% 94%,100% 99%,93% 99.5%,86% 98.9%,79% 99.7%,71% 99%,63% 99.7%,55% 99%,47% 99.6%,39% 99%,31% 99.7%,23% 99%,15% 99.6%,7% 99%,0 99.6%,.7% 88%,0 77%,.6% 66%,0 55%,.7% 44%,0 33%,.6% 22%)}
+    .birthday-paper h2{text-align:center;font-size:clamp(36px,6vw,64px);font-weight:400;line-height:1.2;color:#63243c;margin:0 0 8px}
+    .birthday-subtitle{text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:clamp(19px,3vw,27px);color:#9b4a64;margin:0 0 39px}
+    .birthday-copy{max-width:650px;margin:auto;font-family:"Playfair Display",serif;font-size:clamp(16px,1.8vw,19px);line-height:1.85}
+    .birthday-copy p{margin:0 0 24px}.birthday-copy .birthday-signoff{margin-top:30px;margin-bottom:0;color:#71314a;font-style:italic}
+    .birthday-nav{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:32px auto 0;max-width:900px;color:#fff8f5;font-size:13px;font-weight:700}.birthday-nav a{text-decoration:underline;text-underline-offset:5px}.birthday-nav a:focus-visible{outline:3px solid #fff;outline-offset:5px}
+    @media(max-width:600px){.birthday-slide{padding:72px 12px 35px}.birthday-floral{width:150px;height:95px;top:-43px;left:-10px}.birthday-paper{padding:48px 28px 40px}.birthday-subtitle{margin-bottom:29px}.birthday-copy{font-size:16px;line-height:1.8}.birthday-nav{margin-top:25px}}
+    .favorite-slide{position:relative;isolation:isolate;min-height:100svh;overflow:hidden;background:#26171d;color:#fff8f2;padding:52px 22px 38px;scroll-margin-top:0}
+    .favorite-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2}
+    .favorite-slide:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#26121bd9 0%,#351823b8 40%,#210e19e8 100%)}
+    .favorite-inner{max-width:1110px;margin:auto}
+    .favorite-title{font-family:"Great Vibes",cursive;font-size:clamp(58px,8vw,110px);font-weight:400;line-height:1.15;text-align:center;margin:0 0 3px;text-shadow:0 4px 20px #160911;overflow-wrap:normal}
+    .favorite-intro{text-align:center;font-size:13px;letter-spacing:.08em;color:#fff0e9;margin:0 auto 35px;max-width:620px;line-height:1.7;text-shadow:0 2px 9px #160911}
+    .favorite-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 30px;padding:10px 14px 30px}
+    .favorite-polaroid{min-width:0;margin:0;background:#fffaf4;padding:11px 11px 17px;box-shadow:0 12px 24px #10070bbb;transform:rotate(var(--tilt));transition:transform .2s ease;color:#563344}
+    .favorite-polaroid:nth-child(4n+1){--tilt:-5deg}.favorite-polaroid:nth-child(4n+2){--tilt:5deg}.favorite-polaroid:nth-child(4n+3){--tilt:-3deg}.favorite-polaroid:nth-child(4n){--tilt:6deg}
+    .favorite-polaroid:hover,.favorite-polaroid:focus-within{transform:rotate(0) translateY(-5px);z-index:1}
+    .favorite-photo{position:relative;aspect-ratio:1/1.05;background:linear-gradient(145deg,#ecd8d8,#d9aebd);display:grid;place-items:center;overflow:hidden}
+    .favorite-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .favorite-empty{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;padding:14px;text-align:center;font-size:13px;font-weight:700;color:#65354a}
+    .favorite-empty svg{width:30px;height:30px}
+    .favorite-polaroid figcaption{min-height:27px;display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-style:italic;font-size:15px;text-align:center}
+    .favorite-actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:3px}
+    .favorite-actions button{font-size:11px;font-weight:700;color:#652a42;background:#f7e4e5;border:1px solid #c998a8;border-radius:20px;padding:7px 10px;cursor:pointer}
+    .favorite-actions button:disabled{opacity:.48;cursor:not-allowed}
+    .favorite-upload{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+    .favorite-status{font-size:11px;text-align:center;min-height:16px;margin:5px 0 0;color:#65354a}
+    .favorite-nav{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;margin:25px 14px 0;font-size:13px;font-weight:700}
+    .favorite-nav a{color:#fff8f2;text-decoration:underline;text-underline-offset:5px;text-shadow:0 2px 8px #130611}
+    .favorite-slide :is(button,a,input):focus-visible{outline:3px solid #fff;outline-offset:3px}
+    .favorite-polaroid button:focus-visible{outline-color:#782d4b}
+    @media(max-width:760px){.favorite-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 20px}.favorite-title{font-size:clamp(54px,11vw,83px)}}
+    @media(max-width:440px){.favorite-slide{padding:48px 13px 30px}.favorite-grid{gap:20px 12px;padding:7px 5px 20px}.favorite-polaroid{padding:7px 7px 12px}.favorite-empty{font-size:11px}.favorite-polaroid figcaption{font-size:12px}.favorite-actions button{font-size:10px;padding:6px 8px}.favorite-intro{font-size:12px}.favorite-nav{margin-inline:5px}}
+    @media(prefers-reduced-motion:reduce){.favorite-polaroid{transition:none}}
+    .special-slide{position:relative;isolation:isolate;min-height:100svh;overflow:hidden;background:#320916;color:#fff8f3;padding:clamp(55px,7vw,90px) 22px 40px;scroll-margin-top:0}
+    .special-background{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;z-index:-2}
+    .special-slide:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#24050fdf,#390b1cce 45%,#23040fe8)}
+    .special-inner{max-width:1080px;margin:auto}.special-title{text-align:center;font-family:"Playfair Display",serif;font-size:clamp(46px,8vw,94px);font-weight:400;font-style:italic;line-height:1.1;margin:0 0 10px;text-shadow:0 4px 20px #130208}.special-intro{text-align:center;color:#ffe9e9;font-size:14px;line-height:1.7;margin:0 auto 35px;max-width:570px}
+    .special-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}.special-frame{margin:0;min-width:0;background:#4b1427;border:1px solid #e6b9bd8c;padding:8px;box-shadow:0 12px 30px #15040bbb}.special-frame:nth-child(2){grid-row:span 2}.special-photo{position:relative;aspect-ratio:4/3;display:grid;place-items:center;background:#75364caa;overflow:hidden}.special-frame:nth-child(2) .special-photo{aspect-ratio:3/4.7}.special-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.special-empty{display:flex;flex-direction:column;align-items:center;gap:9px;text-align:center;padding:12px;color:#fff5f2;font-size:13px;font-weight:700}.special-empty svg{width:28px;height:28px}.special-frame figcaption{text-align:center;font-family:"Playfair Display",serif;font-style:italic;font-size:16px;padding:9px 4px 6px}.special-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;padding-bottom:5px}.special-actions button{background:#f8e5e5;color:#4b1427;border:1px solid #fff;border-radius:99px;padding:8px 13px;font-size:12px;font-weight:700;cursor:pointer}.special-actions button:disabled{opacity:.48;cursor:not-allowed}.special-upload{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}.special-status{min-height:16px;margin:4px 0 0;text-align:center;font-size:11px;color:#ffe6e8}.special-nav{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px;margin-top:32px;font-size:13px;font-weight:700}.special-nav a{text-decoration:underline;text-underline-offset:5px}.special-slide :is(a,button):focus-visible{outline:3px solid #fff;outline-offset:4px}
+    @media(max-width:700px){.special-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.special-frame:nth-child(2){grid-row:auto}.special-frame:nth-child(2) .special-photo{aspect-ratio:4/3}}@media(max-width:420px){.special-slide{padding-inline:13px}.special-grid{gap:10px}.special-frame{padding:5px}.special-empty{font-size:11px}.special-frame figcaption{font-size:13px}.special-actions button{font-size:11px;padding:7px 9px}}
+    .birth-gift{min-height:100svh;position:relative;isolation:isolate;overflow:hidden;padding:72px 22px 48px;background:#f9e8df;color:#68404a;scroll-margin-top:0}.birth-gift:before{content:"";position:absolute;inset:0;z-index:-2;background:url('_assets/MAHc4P8a38k/1') center/cover;opacity:.12}.birth-gift:after{content:"✦  ♡  ✦";position:absolute;top:25px;right:7%;color:#b66d80;letter-spacing:22px;font-size:22px;pointer-events:none}.birth-inner{max-width:1040px;margin:auto;text-align:center}.birth-kicker{letter-spacing:.3em;text-transform:uppercase;font-size:12px;font-weight:700;color:#a66478}.birth-title{font-family:"Playfair Display",serif;font-size:clamp(40px,7vw,78px);font-weight:400;line-height:1.15;margin:12px 0;color:#783c55}.birth-intro{max-width:650px;margin:0 auto 30px;line-height:1.8;font-size:15px}.birth-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.birth-card{background:#fffaf5;padding:12px 12px 18px;border:1px solid #e8c9c5;box-shadow:0 14px 35px #7e475022;border-radius:8px;min-width:0}.birth-video-card{grid-column:1/-1;max-width:760px;width:100%;justify-self:center}.birth-media{background:#f4dcd8;position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:4px;display:grid;place-items:center}.birth-video-card .birth-media{aspect-ratio:16/9}.birth-media img,.birth-media video{width:100%;height:100%;object-fit:cover;display:block}.birth-media video{background:#4d2b35}.birth-placeholder{display:grid;place-items:center;gap:8px;padding:20px;color:#925b6d}.birth-placeholder svg{width:36px;height:36px}.birth-card h3{font-family:"Playfair Display",serif;font-weight:400;font-style:italic;font-size:21px;margin:15px 0 10px}.birth-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}.birth-actions label,.birth-actions button{display:inline-flex;align-items:center;justify-content:center;gap:6px;background:#8e526a;color:white;border:0;border-radius:30px;padding:9px 16px;font-size:12px;font-weight:700;cursor:pointer}.birth-actions button{background:#e9cbd0;color:#693c50}.birth-actions button:disabled{opacity:.5;cursor:not-allowed}.birth-actions input{position:absolute;width:1px;height:1px;opacity:0}.birth-actions :is(label,button):focus-visible,.birth-nav a:focus-visible{outline:3px solid #783c55;outline-offset:4px}.birth-status{font-size:12px;min-height:20px;margin:10px 0 0;color:#784358}.birth-nav{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:35px;font-size:13px;font-weight:700}.birth-nav a{color:#783c55;text-underline-offset:5px}@media(max-width:600px){.birth-gift{padding:56px 16px 36px}.birth-grid{gap:12px}.birth-card{padding:7px 7px 14px}.birth-card h3{font-size:17px}.birth-actions label,.birth-actions button{font-size:11px;padding:7px 10px}}@media(max-width:420px){.birth-grid{grid-template-columns:1fr}.birth-video-card{grid-column:auto}}
+    .footer{text-align:center;padding:32px 20px;background:#4e2035;color:#ffe8eb;font-size:13px}
+    @media(min-width:700px){.choice-grid{grid-template-columns:repeat(4,1fr)}.photo-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.photo-grid.two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:700px}.photo-grid.seven{grid-template-columns:repeat(4,minmax(0,1fr))}}
+    @media(max-width:420px){.nav{flex-direction:column;gap:8px}.navlinks{font-size:11px}.choice{min-height:160px;padding:18px}.choice strong{font-size:20px}.photo-card .media-box{padding:10px}.photo-card .media-box strong{font-size:11px}.section{padding:68px 18px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+  </style>
+ </head>
+ <body>
+  <div id="opening" class="opening canva-section" aria-label="Pembuka surat untuk Hani">
+   <div id="flower-scene" class="flower-scene" aria-hidden="true">
+    <div class="flower-base"></div>
+   </div>
+   <button id="flower-cover" class="flower-cover canva-button" type="button" aria-label="Klik bunga untuk membuka surat"> <strong>Untuk Hani Rahmadina</strong> <span>Klik bunga untuk membuka surat ✦</span> </button> <button id="skip-intro" class="skip-intro canva-button" type="button">Lewati animasi · Lihat surat</button>
+   <div class="envelope-stage" id="envelope-stage" aria-hidden="true">
+    <h2 class="canva-text">Ada surat untukmu!</h2>
+    <span class="envelope-bloom bloom-one" aria-hidden="true"></span><span class="envelope-bloom bloom-two" aria-hidden="true"></span> <button id="open-letter" class="envelope canva-button" type="button" aria-label="Klik surat untuk membuka ucapan untuk Hani" tabindex="-1"> <span class="seal" aria-hidden="true">♥</span> <span class="envelope-label">Untuk Hani ♥</span> </button>
+    <p>Klik surat untuk membuka</p>
+    <button id="continue-letter" class="skip-intro canva-button" type="button" style="position:relative;right:auto;top:auto;margin-top:22px" tabindex="-1">Lanjut →</button>
+   </div>
+  </div>
+  <main id="anniversary-slide" class="anniversary-slide canva-section" aria-labelledby="anniversary-title" hidden>
+   <img id="anniversary-background" class="anniversary-photo canva-image" src="_assets/MAHc3E533bM/1" alt="Pasangan mengenakan busana pernikahan tradisional di antara rangkaian bunga merah muda">
+   <div class="anniversary-content">
+    <h1 id="anniversary-title" class="canva-text" tabindex="-1">Happy Anniversary</h1>
+    <button id="heart-button" class="heart-button canva-button" type="button" aria-label="Klik hati untuk melanjutkan ke ucapan anniversary"><i data-lucide="heart" aria-hidden="true"></i></button>
+    <p class="heart-caption canva-text">CLICK THE HEART IF YOU LOVE ME</p>
+   </div>
+  </main>
+  <div id="page" class="page" hidden>
+   <header class="canva-header">
+    <nav class="nav canva-menu" aria-label="Navigasi utama">
+     <a class="brand canva-link" href="#beranda">Untuk Hani ♥</a>
+     <div class="navlinks">
+      <a class="canva-link" href="#pesan">Surat</a> <a class="canva-link" href="#pilihan">Jelajahi</a> <a class="canva-link" href="#musik">Musik</a>
+     </div>
+    </nav>
+   </header>
+   <main>
+    <section id="beranda" class="hero canva-section" aria-labelledby="hero-title">
+     <div class="eyebrow canva-text">Sebuah surat cinta untuk istriku</div>
+     <h1 id="hero-title" class="canva-text">Untukmu, <span>Hani Rahmadina</span></h1>
+     <p class="hero-lead canva-text">Barakallahu fi umrik, istriku. Semoga Allah Subhanahu wa ta'ala melimpahkan kesehatan, kekuatan, dan keberkahan untukmu serta calon anak kita.</p>
+     <div class="dates" aria-label="Tanggal istimewa">
+      <span class="canva-tag">6 Desember 2000 · Hari lahirmu</span> <span class="canva-tag">6 April 2026 · Anniversary kedua</span>
+     </div>
+    </section>
+    <section id="pesan" class="section canva-section" aria-labelledby="message-title">
+     <div class="wrap">
+      <p class="kicker center canva-text">Kata-kata yang kusimpan untukmu</p>
+      <h2 id="message-title" class="section-title center canva-text">Surat untuk istriku</h2>
+      <article class="letter canva-card">
+       <h3 class="canva-text">Selamat ulang tahun, istriku tercinta.</h3>
+       <p class="canva-text">Terima kasih atas semua yang telah kau berikan kepadaku. Semoga di hari ulang tahunmu hari ini, apa pun yang kamu harapkan dan inginkan akan terkabulkan. Begitu juga harapanku kepadamu: semoga kau selalu sehat, selalu bahagia di sisiku, dan tetap menjadi seseorang yang selalu siap untuk kulindungi setiap masa.</p>
+       <h3 class="canva-text">Happy Anniversary, sayangku</h3>
+       <p class="canva-text">Terima kasih telah menjadi bagian dari hidupku. Walau mungkin baru dua tahun lamanya, kau telah melengkapi seluruh hidupku, membuat hariku penuh bahagia, membuat diriku mengerti arti dicintai, dan membuat diriku mengerti betapa senangnya memiliki seorang wanita yang aku cinta.</p>
+       <p class="canva-text">Aku berharap dalam setiap penantian dan hari yang berjalan, dari kemarin, hari ini, sampai besok, kita akan selalu mampu berjalan bersama melewati suka dan duka kehidupan. Berdua menjalani semuanya sampai mendampingi anak kita kelak dewasa. Terima kasih banyak, istriku. Selama dua tahun ini, kau membuat setiap hari, jam, dan detik terasa berharga bagiku saat ada kamu di sisiku.</p>
+       <p class="canva-text">Aku bersyukur kepada Allah karena boleh mengenal cinta yang terasa seperti rumah saat bersamamu. Dalam setiap doa, kuselipkan harapan agar langkah kita selalu dijaga, hati kita selalu lembut, dan kesetiaan kita terus tumbuh melewati waktu.</p>
+       <p class="sign canva-text">Dengan segenap cinta, untuk Hani ♥</p>
+       <a id="letter-next" class="back canva-link" href="#musik">Lanjut ke slide musik <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+      </article>
+     </div>
+    </section>
+    <section id="pilihan" class="section choices canva-section" aria-labelledby="choices-title">
+     <div class="wrap">
+      <p class="kicker center canva-text">Empat halaman kecil tentang kita</p>
+      <h2 id="choices-title" class="section-title center canva-text">Pilih yang ingin kaulihat</h2>
+      <p class="choice-intro center canva-text">Setiap bagian menyimpan ruang untuk kenangan yang suatu hari bisa kita isi bersama.</p>
+      <nav class="choice-grid" aria-label="Pilihan bagian">
+       <a class="choice canva-link" href="#bunga"><img id="choice-rose-image" class="choice-image canva-image" src="https://images.pexels.com/photos/7243273/pexels-photo-7243273.jpeg" alt="An enchanting close-up of pink roses with a dramatic dark background, exuding romance and beauty." loading="lazy"><strong>Bunga</strong><small>momen indah berdua</small></a> <a class="choice canva-link" href="#cincin"><img id="choice-ring-image" class="choice-image canva-image" src="https://images.pexels.com/photos/30206388/pexels-photo-30206388.jpeg" alt="Close-up of wedding rings placed on beautifully embroidered fabric with floral details. Ideal for wedding themes." loading="lazy"><strong>Cincin Pernikahan</strong><small>momen sakral hidup kita</small></a> <a class="choice canva-link" href="#potret"><img id="choice-camera-image" class="choice-image canva-image" src="https://images.pexels.com/photos/1831748/pexels-photo-1831748.jpeg" alt="A vintage camera adorned with pink flowers on an old newspaper, creating a nostalgic and artistic aesthetic." loading="lazy"><strong>Potret</strong><small>momen keseharian kita</small></a> <a class="choice canva-link" href="#hadiah-kelahiran"><img id="choice-gift-image" class="choice-image canva-image" src="https://images.pexels.com/photos/11165819/pexels-photo-11165819.jpeg" alt="Brown gift box with red ribbon surrounded by hearts on a dark stone background." loading="lazy"><strong>Hadiah Istimewa</strong><small>hadiah yang Allah berikan pada ku, melalui bidadari ku</small></a>
+      </nav>
+     </div>
+    </section>
+    <section id="bunga" class="section detail flowers canva-section" aria-labelledby="flower-title">
+     <div class="wrap">
+      <p class="kicker canva-text">01 / Bunga</p>
+      <h2 id="flower-title" class="section-title canva-text">Seikat rasa untukmu</h2>
+      <div class="media-box video-box canva-video" role="img" aria-label="Placeholder video bunga; belum ada video yang dipasang">
+       <i data-lucide="video" aria-hidden="true"></i><strong>Tempatkan video bunga di sini</strong><small>Placeholder video · ganti dengan video pilihanmu</small>
+      </div>
+      <p class="quote canva-text">“Ini mungkin tampak sederhana dan tidak seberapa, karena menurutku semua ini tidak akan sebanding dengan cintamu yang luar biasa. Namun dari hal kecil inilah aku menunjukkan semua isi hatiku hanya kepadamu, sang istriku.”</p>
+      <div id="flower-photos" class="photo-grid two" aria-label="Dua tempat foto bunga"></div>
+      <a class="back canva-link" href="#pilihan"><i data-lucide="arrow-up" aria-hidden="true"></i>Kembali ke pilihan bagian</a>
+     </div>
+    </section>
+    <section id="cincin" class="section detail rings canva-section" aria-labelledby="ring-title">
+     <div class="wrap">
+      <p class="ornament" aria-hidden="true">✧ ◌ ♡ ◌ ✧</p>
+      <p class="kicker canva-text">02 / Cincin pernikahan</p>
+      <h2 id="ring-title" class="section-title canva-text">Janji yang kujaga</h2>
+      <p class="detail-intro canva-text">Seperti cincin yang melingkar tanpa ujung, semoga doa dan cinta selalu menemukan jalan untuk kembali kepada kita. Bunga putih, cahaya lilin, dan pita lembut menjadi pengingat indahnya janji pernikahan.</p>
+      <div class="media-box video-box canva-video" role="img" aria-label="Placeholder video pernikahan; belum ada video yang dipasang">
+       <i data-lucide="video" aria-hidden="true"></i><strong>Tempatkan video pernikahan di sini</strong><small>Placeholder video · ganti dengan video pilihanmu</small>
+      </div>
+      <p class="quote canva-text">“Kuharap dua tahun yang telah kita jalani akan selalu menjadi dua ribu tahun lamanya. Aku bisa berada di sampingmu. Walau mungkin aku tak abadi, aku akan selalu mencintaimu di setiap dimensi.”</p>
+      <div id="ring-photos" class="photo-grid two" aria-label="Dua tempat foto pernikahan"></div>
+      <a class="back canva-link" href="#pilihan"><i data-lucide="arrow-up" aria-hidden="true"></i>Kembali ke pilihan bagian</a>
+     </div>
+    </section>
+    <section id="potret" class="section detail portraits canva-section" aria-labelledby="portrait-title">
+     <div class="wrap">
+      <p class="kicker canva-text">03 / Potret</p>
+      <h2 id="portrait-title" class="section-title canva-text">Album perjalanan kita</h2>
+      <p class="detail-intro canva-text">Ada rasa hangat saat memikirkan perjalanan yang kita lalui bersama. Bukan hanya tentang gambar yang tersimpan, melainkan tentang hati yang terus memilih untuk saling menemani. Semoga setiap halaman berikutnya juga kita isi dengan kasih.</p>
+      <div class="media-box video-box canva-video" role="img" aria-label="Placeholder video kenangan; belum ada video yang dipasang">
+       <i data-lucide="video" aria-hidden="true"></i><strong>Tempatkan video kenangan di sini</strong><small>Placeholder video · ganti dengan video pilihanmu</small>
+      </div>
+      <div id="portrait-photos" class="photo-grid seven" aria-label="Enam tempat foto kenangan"></div>
+      <a class="back canva-link" href="#pilihan"><i data-lucide="arrow-up" aria-hidden="true"></i>Kembali ke pilihan bagian</a>
+     </div>
+    </section>
+    <section id="hadiah-kelahiran" class="birth-gift canva-section" aria-labelledby="birth-title">
+     <div class="birth-inner">
+      <p class="birth-kicker canva-text">✦ Hadiah istimewa ✦</p>
+      <h2 id="birth-title" class="birth-title canva-text">Menyambut Hadiah Terindah</h2>
+      <p class="birth-intro canva-text">Sebuah bab baru yang lembut dan penuh cinta. Semoga kehadiran si kecil kelak membawa hangat, tawa, dan kebahagiaan bagi keluarga kecil kita. ♡</p>
+      <div class="birth-grid">
+       <article class="birth-card birth-video-card canva-card" aria-labelledby="birth-video-title">
+        <div class="birth-media">
+         <div id="birth-video-empty" class="birth-placeholder">
+          <i data-lucide="video" aria-hidden="true"></i><span>Video untuk cerita istimewa kita</span>
+         </div>
+         <video id="birth-video" class="canva-video" controls playsinline hidden aria-label="Video hadiah istimewa"></video>
+        </div>
+        <h3 id="birth-video-title" class="canva-text">Cerita yang akan kita kenang</h3>
+        <div class="birth-actions">
+         <label for="birth-video-input" class="canva-button"><i data-lucide="upload" aria-hidden="true"></i> Unggah / ganti video<input id="birth-video-input" class="canva-input" type="file" accept="video/*" aria-label="Unggah satu video hadiah"></label><button id="birth-video-remove" class="canva-button" type="button" disabled>Hapus video</button>
+        </div>
+        <p id="birth-video-status" class="birth-status" role="status">Pilih satu video dari perangkatmu.</p>
+       </article>
+       <article class="birth-card canva-card" aria-labelledby="birth-photo-title-1">
+        <div class="birth-media">
+         <img id="birth-photo-1" class="canva-image" src="_assets/MAHc4G4i2eQ/1" alt="Cetakan foto USG bayi yang dipegang dengan tangan" loading="lazy">
+        </div>
+        <h3 id="birth-photo-title-1" class="canva-text">Awal cerita kecil kita</h3>
+        <div class="birth-actions">
+         <label for="birth-photo-input-1" class="canva-button">Unggah / ganti foto<input id="birth-photo-input-1" class="canva-input" type="file" accept="image/*" aria-label="Unggah foto pertama hadiah"></label><button id="birth-photo-reset-1" class="canva-button" type="button" disabled>Kembalikan foto</button>
+        </div>
+        <p id="birth-photo-status-1" class="birth-status" role="status">Foto kenangan pertama.</p>
+       </article>
+       <article class="birth-card canva-card" aria-labelledby="birth-photo-title-2">
+        <div class="birth-media">
+         <img id="birth-photo-2" class="canva-image" src="_assets/MAHc4DpdxV8/1" alt="Pasangan berdiri di depan tirai merah sambil memegang rangkaian foto USG bayi" loading="lazy">
+        </div>
+        <h3 id="birth-photo-title-2" class="canva-text">Bahagia yang bertumbuh</h3>
+        <div class="birth-actions">
+         <label for="birth-photo-input-2" class="canva-button">Unggah / ganti foto<input id="birth-photo-input-2" class="canva-input" type="file" accept="image/*" aria-label="Unggah foto kedua hadiah"></label><button id="birth-photo-reset-2" class="canva-button" type="button" disabled>Kembalikan foto</button>
+        </div>
+        <p id="birth-photo-status-2" class="birth-status" role="status">Foto kenangan kedua.</p>
+       </article>
+      </div>
+      <nav class="birth-nav canva-menu" aria-label="Navigasi hadiah istimewa">
+       <a class="canva-link" href="#potret">← Potret kita</a><a class="canva-link" href="#musik">Lanjut ke musik →</a>
+      </nav>
+     </div>
+    </section>
+    <section id="musik" class="section detail music canva-section" aria-labelledby="music-title">
+     <div class="wrap">
+      <p class="kicker canva-text">04 / Halaman musik</p>
+      <h2 id="music-title" class="scrap-heading canva-text">A SONG THAT REMINDS ME OF YOU</h2>
+      <p class="scrap-script canva-text" aria-hidden="true">You</p>
+      <div class="scrap-board">
+       <div id="vinyl" class="vinyl" role="img" aria-label="Piringan hitam, berhenti">
+        <span class="vinyl-label">♥</span>
+       </div>
+       <div class="scrap-photo one canva-card">
+        <input type="file" id="music-photo-1" accept="image/*" aria-label="Ganti foto kenangan pertama"><label for="music-photo-1"><img id="music-memory-1" class="canva-image" src="_assets/MAHc37XZKMM/1" alt="Pasangan berpakaian hitam berpose berdekatan di studio" loading="lazy"></label>
+       </div>
+       <div class="scrap-photo two canva-card">
+        <input type="file" id="music-photo-2" accept="image/*" aria-label="Ganti foto kenangan kedua"><label for="music-photo-2"><img id="music-memory-2" class="canva-image" src="_assets/MAHc39aURPA/1" alt="Pasangan berselfie bersama di pusat perbelanjaan" loading="lazy"></label>
+       </div>
+       <div class="scrap-photo three canva-card">
+        <input type="file" id="music-photo-3" accept="image/*" aria-label="Ganti foto kenangan ketiga"><label for="music-photo-3"><img id="music-memory-3" class="canva-image" src="_assets/MAHc4blxfms/1" alt="Pasangan berpose bersama di depan tirai hijau, perempuan mengenakan hijab dan tunik abu-abu" loading="lazy"></label>
+       </div>
+       <span class="scrap-flower" aria-hidden="true">✿</span>
+       <div class="player canva-panel" aria-label="Pemutar musik">
+        <button id="music-play" class="canva-button" type="button" aria-label="Putar lagu" disabled><i data-lucide="play" aria-hidden="true"></i></button>
+        <div class="track-info">
+         <strong id="track-title" class="canva-text">Belum ada lagu</strong><span id="track-artist" class="canva-text">Artis belum diketahui</span>
+        </div>
+        <div class="track-progress">
+         <span id="current-time">0:00</span><input id="music-progress" class="canva-progress" type="range" min="0" max="100" value="0" disabled aria-label="Posisi lagu"><span id="total-time">0:00</span>
+        </div>
+       </div>
+      </div>
+      <div class="upload-row">
+       <label for="music-upload"><i data-lucide="upload" aria-hidden="true"></i> Unggah / ganti lagu <input id="music-upload" class="canva-input" type="file" accept="audio/*" aria-label="Unggah atau ganti berkas audio"></label>
+       <p id="music-status" role="status">Pilih berkas audio dari perangkatmu untuk mulai mendengarkan. Nama lagu diambil dari nama berkas; artis dapat ditambahkan melalui nama berkas “Judul - Artis”.</p>
+      </div>
+      <audio id="music-audio" preload="metadata"></audio>
+      <nav class="scrap-nav" aria-label="Navigasi slide">
+       <a class="canva-link" href="#pesan"><i data-lucide="arrow-left" aria-hidden="true"></i>Slide sebelumnya · Surat</a><a class="canva-link" href="#kalung">Slide berikutnya · Anniversary <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+      </nav>
+     </div>
+    </section>
+    <section id="kalung" class="locket-slide canva-section" aria-labelledby="locket-title">
+     <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <defs>
+       <clipPath id="locket-heart-clip" clipPathUnits="objectBoundingBox">
+        <path d="M .5 .95 C .42 .87 .05 .62 .05 .34 C .05 .08 .37 .03 .5 .23 C .63 .03 .95 .08 .95 .34 C .95 .62 .58 .87 .5 .95 Z" />
+       </clipPath>
+      </defs>
+     </svg>
+     <div id="rising-petals" class="rising-petals" aria-hidden="true"></div>
+     <div class="locket-inner">
+      <h2 id="locket-title" class="locket-title canva-text">Happy Anniversary!</h2>
+      <p class="locket-subtitle canva-text">Dua hati, satu cerita selamanya ♥</p>
+      <div class="lockets">
+       <article class="locket-card canva-card" aria-labelledby="locket-label-1">
+        <span class="locket-chain" aria-hidden="true"></span>
+        <div class="locket-frame">
+         <div class="locket-metal"></div>
+         <div class="locket-rim"></div>
+         <div class="locket-center">
+          <span id="locket-placeholder-1" class="locket-placeholder" hidden>♡ 
+           <br>Foto untuk hati pertama</span><img id="locket-image-1" class="canva-image" src="_assets/MAHc3uPZQnU/1" alt="Perempuan tersenyum mengenakan hijab dan kacamata, membentuk hati dengan tangan" loading="lazy">
+         </div>
+        </div>
+        <h3 id="locket-label-1" class="canva-text">Hati pertama</h3>
+        <input id="locket-upload-1" class="locket-input canva-input" type="file" accept="image/*" aria-label="Pilih foto untuk kalung hati pertama" tabindex="-1">
+        <div class="locket-controls">
+         <button id="locket-change-1" class="canva-button" type="button" aria-controls="locket-upload-1">Unggah foto</button><button id="locket-remove-1" class="canva-button" type="button" disabled>Hapus foto</button>
+        </div>
+        <p id="locket-status-1" class="locket-status" role="status">Belum ada foto.</p>
+       </article>
+       <article class="locket-card canva-card" aria-labelledby="locket-label-2">
+        <span class="locket-chain" aria-hidden="true"></span>
+        <div class="locket-frame">
+         <div class="locket-metal"></div>
+         <div class="locket-rim"></div>
+         <div class="locket-center">
+          <span id="locket-placeholder-2" class="locket-placeholder" hidden>♡ 
+           <br>Foto untuk hati kedua</span><img id="locket-image-2" class="canva-image" src="_assets/MAHc3nD8O0k/1" alt="Laki-laki tersenyum mengenakan kemeja gelap, membentuk hati dengan tangan" loading="lazy">
+         </div>
+        </div>
+        <h3 id="locket-label-2" class="canva-text">Hati kedua</h3>
+        <input id="locket-upload-2" class="locket-input canva-input" type="file" accept="image/*" aria-label="Pilih foto untuk kalung hati kedua" tabindex="-1">
+        <div class="locket-controls">
+         <button id="locket-change-2" class="canva-button" type="button" aria-controls="locket-upload-2">Unggah foto</button><button id="locket-remove-2" class="canva-button" type="button" disabled>Hapus foto</button>
+        </div>
+        <p id="locket-status-2" class="locket-status" role="status">Belum ada foto.</p>
+       </article>
+      </div>
+      <nav class="locket-nav canva-menu" aria-label="Navigasi slide kalung">
+       <a class="canva-link" href="#musik">← Kembali ke slide musik</a><a class="canva-link" href="#kalender-kenangan">Lanjut ke kalender kenangan →</a>
+      </nav>
+     </div>
+    </section>
+    <section id="kalender-kenangan" class="calendar-slide canva-section" aria-labelledby="calendar-slide-title">
+     <div class="calendar-inner">
+      <p class="calendar-kicker canva-text">Halaman kecil tentang kita · ♥</p>
+      <h2 id="calendar-slide-title" class="canva-text">Tanggal yang selalu kuingat</h2>
+      <div class="calendar-board">
+       <div class="memory-strip" aria-label="Tiga bingkai foto pasangan">
+        <div class="memory-frame canva-card">
+         <div class="memory-window">
+          <span id="memory-empty-1" class="memory-empty">♡ 
+           <br>Foto kita yang pertama</span><img id="memory-image-1" class="canva-image" src="_assets/MAHc3vwoSts/1" alt="Pasangan duduk bersama di dalam mobil dengan kue ulang tahun" loading="lazy" style="object-position:center 38%">
+         </div>
+         <input id="memory-upload-1" class="memory-input canva-input" type="file" accept="image/*" aria-label="Pilih foto pasangan pertama" tabindex="-1">
+         <div class="memory-actions">
+          <span>Kenangan 01</span><button id="memory-change-1" class="canva-button" type="button" aria-label="Unggah foto pasangan pertama">Unggah foto</button><button id="memory-remove-1" class="canva-button" type="button" aria-label="Hapus foto pasangan pertama" disabled>Hapus</button>
+         </div>
+         <span id="memory-status-1" class="memory-status" role="status"></span>
+        </div>
+        <div class="memory-frame canva-card">
+         <div class="memory-window">
+          <span id="memory-empty-2" class="memory-empty">♡ 
+           <br>Foto kita yang kedua</span><img id="memory-image-2" class="canva-image" src="_assets/MAHc3s-np6U/1" alt="Pasangan mengenakan pakaian adat cokelat dan hitam berdiri berdampingan" loading="lazy" style="object-position:center 35%">
+         </div>
+         <input id="memory-upload-2" class="memory-input canva-input" type="file" accept="image/*" aria-label="Pilih foto pasangan kedua" tabindex="-1">
+         <div class="memory-actions">
+          <span>Kenangan 02</span><button id="memory-change-2" class="canva-button" type="button" aria-label="Unggah foto pasangan kedua">Unggah foto</button><button id="memory-remove-2" class="canva-button" type="button" aria-label="Hapus foto pasangan kedua" disabled>Hapus</button>
+         </div>
+         <span id="memory-status-2" class="memory-status" role="status"></span>
+        </div>
+        <div class="memory-frame canva-card">
+         <div class="memory-window">
+          <span id="memory-empty-3" class="memory-empty">♡ 
+           <br>Foto kita yang ketiga</span><img id="memory-image-3" class="canva-image" src="_assets/MAHc3sDsKuY/1" alt="Pasangan mengenakan pakaian adat krem dan emas dengan hiasan kepala" loading="lazy" style="object-position:center 32%">
+         </div>
+         <input id="memory-upload-3" class="memory-input canva-input" type="file" accept="image/*" aria-label="Pilih foto pasangan ketiga" tabindex="-1">
+         <div class="memory-actions">
+          <span>Kenangan 03</span><button id="memory-change-3" class="canva-button" type="button" aria-label="Unggah foto pasangan ketiga">Unggah foto</button><button id="memory-remove-3" class="canva-button" type="button" aria-label="Hapus foto pasangan ketiga" disabled>Hapus</button>
+         </div>
+         <span id="memory-status-3" class="memory-status" role="status"></span>
+        </div>
+       </div>
+       <article class="calendar-paper canva-card" aria-labelledby="december-title">
+        <span class="calendar-flourish" aria-hidden="true">~ ♡ ~</span>
+        <h3 id="december-title" class="canva-text">Desember</h3>
+        <p id="calendar-main-date" class="calendar-main-date canva-text">6 Desember 2026</p>
+        <p class="calendar-note canva-text">Pilih tanggal untuk menandai kenangan</p>
+        <div id="december-grid" class="calendar-grid" role="group" aria-label="Tanggal bulan Desember 2026"></div>
+        <p id="calendar-romantic-note" class="calendar-romantic-note canva-text">Tanggal yang selalu ku ingat, dihari pernikahan kita dan ulang tahun mu</p>
+        <p id="calendar-selection" class="calendar-selection canva-text" role="status">♥ 6 Desember 2026 · hari istimewamu</p>
+       </article>
+      </div>
+      <nav class="calendar-nav canva-menu" aria-label="Navigasi slide kalender">
+       <a class="canva-link" href="#kalung">← Kembali ke slide sebelumnya</a><a class="canva-link" href="#alasan-cinta">Lanjut ke alasan cinta →</a>
+      </nav>
+     </div>
+    </section>
+    <section id="alasan-cinta" class="reasons-slide canva-section" aria-labelledby="reasons-title">
+     <div class="reasons-inner">
+      <p class="reasons-kicker canva-text">Sepuluh hal kecil, satu cinta yang besar ♡</p>
+      <h2 id="reasons-title" class="reasons-title canva-text">10 REASONS WHY I LOVE YOU</h2>
+      <div class="reasons-board">
+       <ol class="reasons-list" aria-label="Alasan satu sampai lima">
+        <li class="reason-note canva-card" data-number="01">Karno senyum kamu biso nenangke hatiku.</li>
+        <li class="reason-note canva-card" data-number="02">Karno kamu selalu biso buat aku bahagio.</li>
+        <li class="reason-note canva-card" data-number="03">Karno samo kamu, aku ngeraso lengkap.</li>
+        <li class="reason-note canva-card" data-number="04">Karno kamu selalu ado di saat aku butuh.</li>
+        <li class="reason-note canva-card" data-number="05">Karno matomu selalu biso buat aku jatuh cinto lagi.</li>
+       </ol>
+       <figure class="cat-polaroid canva-card" aria-label="Foto orang bertopi hitam dengan ekspresi terkejut, bergerak lembut">
+        <img id="central-photo" class="cat-art canva-image" src="_assets/MAHc3P9GZVg/1" alt="Orang bertopi hitam berekspresi terkejut sambil menunjuk dagu" loading="lazy">
+        <svg class="cat-art-original" viewBox="0 0 400 500" role="img" aria-labelledby="cat-art-title" xmlns="http://www.w3.org/2000/svg" hidden>
+         <title id="cat-art-title">Animasi kucing bergerak lembut, bertopi dan berkacamata hitam memegang buket bunga merah muda</title>
+         <defs>
+          <radialGradient id="cat-bg">
+           <stop stop-color="#f8e8d9" /><stop offset="1" stop-color="#d9ada8" />
+          </radialGradient>
+          <linearGradient id="cat-fur" x2="1" y2="1">
+           <stop stop-color="#d8a271" /><stop offset=".5" stop-color="#b77a58" /><stop offset="1" stop-color="#80513e" />
+          </linearGradient>
+          <linearGradient id="cat-hat" x2="0" y2="1">
+           <stop stop-color="#fff9e9" /><stop offset="1" stop-color="#c9b69d" />
+          </linearGradient>
+         </defs>
+         <path fill="url(#cat-bg)" d="M0 0h400v500H0z" />
+         <g fill="#fff7e9" opacity=".6">
+          <circle cx="44" cy="61" r="3" /><circle cx="352" cy="90" r="4" /><circle cx="330" cy="375" r="3" /><path d="M55 334l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" />
+         </g>
+         <ellipse cx="201" cy="483" rx="150" ry="17" fill="#854f6050" /><path d="M99 434q-9-117 75-143h54q90 27 74 143l-26 54H125z" fill="url(#cat-fur)" stroke="#734b39" stroke-width="5" /><path d="M141 332q59 41 119 0l-11 109H150z" fill="#f7e3c7" /><path d="M103 211L93 87q52 9 75 70 36-12 65 1 31-60 80-69l-10 137z" fill="url(#cat-fur)" stroke="#714638" stroke-width="6" /><path d="M112 113l9 69 38-22q-18-33-47-47m180 1-8 69-36-22q17-34 44-47" fill="#d78b8c" /><ellipse cx="201" cy="238" rx="113" ry="119" fill="url(#cat-fur)" stroke="#714638" stroke-width="5" /><path d="M135 280q66 86 132 0-13 78-66 83-55-5-66-83" fill="#f9e5cf" /><path d="M176 288q25-14 50 0l-25 22z" fill="#824954" /><path d="M201 310v17m0 0q-16 12-28-2m28 2q16 12 28-2" fill="none" stroke="#693e3b" stroke-width="4" stroke-linecap="round" />
+         <g stroke="#76483e" stroke-width="2" stroke-linecap="round">
+          <path d="M170 306l-85-14m83 21-83 5m148-12 84-14m-83 21 82 5" />
+         </g>
+         <path d="M90 204q110-25 221 0" fill="none" stroke="#ede0c9" stroke-width="17" /><path d="M121 181l20-105q60-26 119 0l20 105q-81 35-159 0" fill="url(#cat-hat)" stroke="#b6a189" stroke-width="4" /><path d="M126 157q77 23 150 0l-5 25q-70 24-140 0z" fill="#9a4c65" /><ellipse cx="200" cy="191" rx="139" ry="22" fill="#eee0c6" stroke="#b9a990" stroke-width="4" />
+         <g fill="#25232c" stroke="#1b1b22" stroke-width="5">
+          <path d="M105 223q39-18 87 0l-5 52q-37 25-70-7z" /><path d="M208 223q48-18 87 0l-12 45q-33 32-70 7z" />
+         </g>
+         <path d="M192 228q9-8 16 0" fill="none" stroke="#25232c" stroke-width="8" /><path d="M121 229l38-7-31 27m92-20 38-7-30 27" fill="#ffffff38" />
+         <g transform="translate(200 360)">
+          <path d="M-45 35q50 78 101 0L10 120z" fill="#c9a783" stroke="#997551" stroke-width="4" /><path d="M-28 28q-20-60-57-55m83 56q-2-73-3-92m14 92q25-73 62-68m-51 70q53-65 80-43" fill="none" stroke="#4c754a" stroke-width="7" />
+          <g fill="#a74764" stroke="#83334f" stroke-width="3">
+           <circle cx="-85" cy="-32" r="22" /><circle cx="-12" cy="-68" r="25" /><circle cx="69" cy="-44" r="23" /><circle cx="103" cy="-18" r="19" /><circle cx="-41" cy="-37" r="21" />
+          </g>
+          <g fill="#e78da0">
+           <circle cx="-91" cy="-39" r="8" /><circle cx="-17" cy="-76" r="9" /><circle cx="65" cy="-52" r="8" /><circle cx="98" cy="-26" r="7" />
+          </g>
+          <path d="M-54 29q-22-9-30-26m92 23q53-20 70-3" fill="none" stroke="#53764c" stroke-width="10" stroke-linecap="round" />
+         </g>
+         <path d="M134 383q26-10 46 27l13 25q-40 20-64-8m137-44q-26-10-46 27l-13 25q40 20 64-8" fill="url(#cat-fur)" stroke="#754737" stroke-width="5" />
+        </svg>
+        <figcaption class="cat-caption canva-text">for you, always ♡</figcaption>
+        <span class="reasons-sticker" aria-hidden="true">✿</span>
+       </figure>
+       <ol class="reasons-list" start="6" aria-label="Alasan enam sampai sepuluh">
+        <li class="reason-note canva-card" data-number="06">Karno kamu nerimo aku apo adonyo.</li>
+        <li class="reason-note canva-card" data-number="07">Karno suaramu selalu jadi penenang hatiku.</li>
+        <li class="reason-note canva-card" data-number="08">Karno kamu biso buat hari biaso jadi istimewa.</li>
+        <li class="reason-note canva-card" data-number="09">Karno setiap detik samo kamu selalu berharga.</li>
+        <li class="reason-note reason-ten canva-card" data-number="10">Karno Allah yang milihke kamu, bidadari dari surgo-Nyo untuk aku.<span class="reason-ten-cat" role="img" aria-label="Kucing 3D mungil bergerak lembut dengan ekor bergoyang dan hati romantis"><span class="cat-tail"></span><span class="cat-body"></span><span class="cat-ear left"></span><span class="cat-ear right"></span><span class="cat-head"><span class="cat-eye left"></span><span class="cat-eye right"></span><span class="cat-muzzle"></span></span><span class="cat-heart" aria-hidden="true">♥</span></span></li>
+       </ol>
+      </div>
+      <nav class="reasons-nav canva-menu" aria-label="Navigasi slide alasan cinta">
+       <a class="canva-link" href="#kalender-kenangan">← Kembali ke kalender kenangan</a><a class="canva-link" href="#kolase-kenangan">Lanjut ke kolase kenangan →</a>
+      </nav>
+     </div>
+    </section>
+    <section id="kolase-kenangan" class="keepsake-slide canva-section" aria-labelledby="keepsake-title">
+     <div class="keepsake-inner">
+      <p class="keepsake-kicker canva-text">Satu halaman lagi untuk kita ♡</p>
+      <h2 id="keepsake-title" class="keepsake-title canva-text">Bunga &amp; kenangan kita</h2>
+      <div class="keepsake-board">
+       <article class="keepsake-paper canva-card">
+        <h3 class="canva-text">Hapus perlahan, lihat kenangan kita</h3>
+        <p class="canva-text">Unggah satu foto, lalu usap kertas dengan penghapus pensil. Dengan keyboard, fokuskan kertas dan tekan panah untuk menghapus sedikit demi sedikit.</p>
+        <div id="scratch-frame" class="scratch-frame">
+         <span id="scratch-empty" class="scratch-empty" hidden>Foto pilihanmu akan hadir di balik kertas ♡</span><img id="scratch-photo" class="canva-image" src="_assets/MAHc3_jEWdI/1" alt="Pasangan pengantin mengenakan busana adat merah dan emas, tersenyum sambil berpose bersama" loading="lazy"><canvas id="scratch-canvas" tabindex="0" role="img" aria-label="Lapisan kertas foto. Geser jari atau mouse, atau gunakan tombol panah untuk menghapus" aria-describedby="scratch-status"></canvas>
+        </div>
+        <input id="scratch-upload" class="keepsake-file canva-input" type="file" accept="image/*" aria-label="Pilih foto kenangan">
+        <div class="keepsake-actions">
+         <button id="scratch-change" class="canva-button" type="button">Unggah foto</button><button id="scratch-reset" class="canva-button" type="button" disabled>Ulangi penghapus</button><button id="scratch-remove" class="canva-button" type="button" disabled>Hapus foto</button>
+        </div>
+        <p id="scratch-status" class="keepsake-status canva-text" role="status">Belum ada foto. Pilih foto untuk memulai.</p>
+       </article>
+       <div class="keepsake-side">
+        <div class="bouquet-card canva-card" role="group" aria-label="Foto mawar merah muda dengan pita yang bergerak lembut">
+         <img id="keepsake-rose-photo" class="bouquet-rose canva-image" src="_assets/MAHc3HwiVlo/1" alt="Tiga bunga mawar merah muda yang mekar di taman" loading="lazy">
+         <svg viewBox="0 0 320 310" aria-hidden="true">
+          <g class="bouquet-ribbon" fill="#a95370">
+           <path d="M157 226Q93 187 105 237Q127 255 157 226M157 226Q222 181 211 239Q188 253 157 226M152 237L126 291L156 271L174 290L165 236Z" /><circle cx="157" cy="228" r="12" fill="#c8758f" />
+          </g>
+         </svg>
+        </div>
+        <article class="keepsake-video canva-card">
+         <h3 class="canva-text">Lagu yang mengingatkanku padamu</h3>
+         <label for="keepsake-youtube">Tempel link video YouTube</label><input id="keepsake-youtube" class="canva-input" type="url" placeholder="https://www.youtube.com/watch?v=..." autocomplete="off"><button id="keepsake-load" class="canva-button" type="button">Muat video</button>
+         <p id="keepsake-video-status" class="canva-text" role="status">Video akan dibuka langsung di YouTube agar tetap nyaman ditonton.</p>
+         <div id="youtube-preview" class="youtube-preview canva-video" aria-label="Area video YouTube">
+          <span>Video pilihanmu akan tampil di sini ♡</span>
+         </div>
+        </article>
+       </div>
+      </div>
+      <nav class="keepsake-nav canva-menu" aria-label="Navigasi slide kolase">
+       <a class="canva-link" href="#alasan-cinta">← Kembali ke alasan cinta</a><a class="canva-link" href="#surat-ulang-tahun">Lanjut ke surat ulang tahun →</a>
+      </nav>
+     </div>
+    </section>
+    <section id="surat-ulang-tahun" class="birthday-slide canva-section" aria-labelledby="birthday-title">
+     <div class="birthday-inner">
+      <div class="birthday-floral" aria-hidden="true">
+       <svg viewBox="0 0 230 130" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#b6a89c" stroke-width="2.5" stroke-linecap="round">
+         <path d="M12 4Q65 34 144 96M36 6Q81 44 120 116M73 3Q105 32 170 78" /><path d="M40 25q-14-2-18-13m33 25q-10 4-14 18m42-3q4-16 19-22m7 36q-13 1-23 16m42 2q2-16 18-20" />
+        </g>
+        <g fill="#fffdf8" stroke="#e6ded5" stroke-width="1.2">
+         <g transform="translate(27 16)">
+          <ellipse rx="10" ry="22" transform="rotate(0) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(72) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(144) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(216) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(288) translate(0 -15)" />
+         </g>
+         <g transform="translate(96 39) scale(.8)">
+          <ellipse rx="10" ry="22" transform="rotate(0) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(72) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(144) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(216) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(288) translate(0 -15)" />
+         </g>
+         <g transform="translate(145 84) scale(.65)">
+          <ellipse rx="10" ry="22" transform="rotate(0) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(72) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(144) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(216) translate(0 -15)" /><ellipse rx="10" ry="22" transform="rotate(288) translate(0 -15)" />
+         </g>
+        </g>
+        <g fill="#d2b697">
+         <circle cx="27" cy="16" r="6" /><circle cx="96" cy="39" r="5" /><circle cx="145" cy="84" r="4" />
+        </g>
+       </svg>
+      </div>
+      <article class="birthday-paper canva-card" aria-label="Surat ulang tahun untuk Hani">
+       <h2 id="birthday-title" class="canva-text">To Hani, my Pretty</h2>
+       <p class="birthday-subtitle canva-text">Happy Birthday, my love</p>
+       <div class="birthday-copy">
+        <p class="canva-text">Barakallahu fi umrik, istriku, Hani Rahmadina. Semoga Allah Subhanahu wa ta'ala senantiasa melimpahkan kesehatan, kekuatan, kebahagiaan, dan keberkahan untukmu serta calon anak kita. Semoga setiap langkahmu selalu berada dalam lindungan-Nya.</p>
+        <p class="canva-text">Terima kasih atas semua hal yang telah kau berikan kepadaku. Di hari ulang tahunmu ini, aku berdoa semoga apa pun yang kamu harapkan dan inginkan menjadi jalan kebaikan yang Allah kabulkan. Semoga kamu selalu sehat, bahagia di sisiku, dan tetap menjadi perempuan yang ingin kujaga dalam setiap musim kehidupan.</p>
+        <p class="canva-text">Aku mungkin tidak selalu pandai merangkai kata atau menunjukkan rasa dengan sempurna. Namun satu hal yang ingin selalu kamu tahu: kehadiranmu adalah hadiah yang tidak pernah berhenti kusyukuri.</p>
+        <p class="birthday-signoff canva-text">Dengan cinta yang selalu pulang kepadamu,
+         <br>
+         Dicky</p>
+       </div>
+      </article>
+      <nav class="birthday-nav canva-menu" aria-label="Navigasi surat ulang tahun">
+       <a class="canva-link" href="#kolase-kenangan">← Kembali ke slide scrapbook</a><a class="canva-link" href="#favorite-memories">Lanjut ke kenangan favorit →</a>
+      </nav>
+     </div>
+    </section>
+    <section id="favorite-memories" class="favorite-slide canva-section" aria-labelledby="favorite-title">
+     <img id="favorite-background" class="favorite-background canva-image" src="_assets/MAHc3GmhR9c/1" alt="Pasangan dalam busana pernikahan berdiri bersama di dekat jendela" loading="lazy">
+     <div class="favorite-inner">
+      <h2 id="favorite-title" class="favorite-title canva-text">Favorite memories together</h2>
+      <p class="favorite-intro canva-text">Keping-keping cerita kita ♡ Pilih foto untuk mengisi setiap bingkai kenangan.</p>
+      <div id="favorite-grid" class="favorite-grid" aria-label="Delapan bingkai polaroid kenangan yang dapat diisi"></div>
+      <nav class="favorite-nav canva-menu" aria-label="Navigasi kenangan favorit">
+       <a class="canva-link" href="#surat-ulang-tahun">← Kembali ke surat ulang tahun</a><a class="canva-link" href="#our-special-moment">Lanjut ke momen spesial →</a>
+      </nav>
+     </div>
+    </section>
+    <section id="our-special-moment" class="special-slide canva-section" aria-labelledby="special-title">
+     <img id="special-background" class="special-background canva-image" src="_assets/MAHc3BTk0Zk/1" alt="Pengantin perempuan dengan busana tradisional di bawah rangkaian bunga putih bersama dua pendamping" loading="lazy">
+     <div class="special-inner">
+      <h2 id="special-title" class="special-title canva-text">Our special moment</h2>
+      <p class="special-intro canva-text">Ruang untuk setiap kenangan indah kita. Unggah foto pilihanmu ke dalam bingkai di bawah ini.</p>
+      <div id="special-grid" class="special-grid" aria-label="Lima bingkai foto momen spesial yang dapat diisi"></div>
+      <nav class="special-nav canva-menu" aria-label="Navigasi momen spesial">
+       <a class="canva-link" href="#favorite-memories">← Kembali ke kenangan favorit</a><a class="canva-link" href="#pilihan">Lanjut menjelajahi bagian lain →</a>
+      </nav>
+     </div>
+    </section>
+   </main>
+   <footer class="footer canva-footer">Dengan cinta dan doa, untuk Hani Rahmadina ♥</footer>
+  </div>
+  <script>
+    const letterSection = document.getElementById('pesan');
+    letterSection.after(document.getElementById('musik'));
+    document.getElementById('musik').after(document.getElementById('kalung'));
+    document.getElementById('kalung').after(document.getElementById('kalender-kenangan'));
+    document.getElementById('kalender-kenangan').after(document.getElementById('alasan-cinta'));
+    document.getElementById('alasan-cinta').after(document.getElementById('kolase-kenangan'));
+    document.getElementById('kolase-kenangan').after(document.getElementById('surat-ulang-tahun'));
+    document.getElementById('surat-ulang-tahun').after(document.getElementById('favorite-memories'));
+    const favoriteGrid=document.getElementById('favorite-grid');
+    const favoritePhotos=[
+      {src:'_assets/MAHc4JEePEw/1',alt:'Swafoto pasangan bersama di tepi pantai',position:'center 40%'},
+      {src:'_assets/MAHc4DcuunM/1',alt:'Pasangan menikmati makan bersama di restoran',position:'center 35%'},
+      {src:'_assets/MAHc4IwikJs/1',alt:'Pasangan bergandengan tangan mengenakan kacamata hitam',position:'center 28%'},
+      {src:'_assets/MAHc4Ng4lLU/1',alt:'Pasangan berfoto melalui cermin di tempat olahraga',position:'center 35%'},
+      {src:'_assets/MAHc4Md8A-Y/1',alt:'Pasangan berfoto bersama di depan toko',position:'center 40%'},
+      {src:'_assets/MAHc4P8a38k/1',alt:'Pasangan merentangkan tangan di kolam bola merah muda',position:'center 42%'},
+      {src:'_assets/MAHc4HL-YOM/1',alt:'Pasangan berfoto bersama melalui cermin besar',position:'center 38%'},
+      {src:'_assets/MAHc4J_tQig/1',alt:'Pasangan duduk bersama di restoran dengan kue perayaan',position:'center 35%'}
+    ];
+    for(let i=1;i<=8;i++){
+      const frame=document.createElement('figure');frame.className='favorite-polaroid canva-card';frame.innerHTML=`<div class="favorite-photo canva-panel"><div class="favorite-empty" id="favorite-empty-${i}"><i data-lucide="image-plus" aria-hidden="true"></i><span>Foto kenangan ${i}</span></div><img id="favorite-image-${i}" class="canva-image" alt="Foto kenangan bersama ${i} yang diunggah" loading="lazy" hidden></div><figcaption class="canva-text">Our little moment ${i}</figcaption><input id="favorite-upload-${i}" class="favorite-upload canva-input" type="file" accept="image/*" aria-label="Pilih foto kenangan ${i}" tabindex="-1"><div class="favorite-actions"><button id="favorite-change-${i}" class="canva-button" type="button" aria-label="Unggah foto kenangan ${i}">Unggah foto</button><button id="favorite-remove-${i}" class="canva-button" type="button" aria-label="Hapus foto kenangan ${i}" disabled>Hapus</button></div><p id="favorite-status-${i}" class="favorite-status canva-text" role="status" aria-live="polite"></p>`;favoriteGrid.appendChild(frame);
+      const input=frame.querySelector('input'),image=frame.querySelector('img'),empty=frame.querySelector('.favorite-empty'),change=frame.querySelector(`#favorite-change-${i}`),remove=frame.querySelector(`#favorite-remove-${i}`),status=frame.querySelector('.favorite-status');let photoURL=null;
+      const initialPhoto=favoritePhotos[i-1];
+      if(initialPhoto){image.src=initialPhoto.src;image.alt=initialPhoto.alt;image.style.objectPosition=initialPhoto.position;image.hidden=false;empty.hidden=true;remove.disabled=false;change.textContent='Ganti foto';change.setAttribute('aria-label',`Ganti foto kenangan ${i}`)}
+      change.addEventListener('click',()=>input.click());
+      input.addEventListener('change',()=>{const file=input.files?.[0];if(!file)return;if(!file.type.startsWith('image/')){status.textContent='Pilih berkas gambar yang valid.';input.value='';return}const next=URL.createObjectURL(file),probe=new Image();probe.onload=()=>{if(photoURL)URL.revokeObjectURL(photoURL);photoURL=next;image.src=next;image.hidden=false;empty.hidden=true;remove.disabled=false;change.textContent='Ganti foto';change.setAttribute('aria-label',`Ganti foto kenangan ${i}`);status.textContent=`Foto kenangan ${i} berhasil ditampilkan.`};probe.onerror=()=>{URL.revokeObjectURL(next);input.value='';status.textContent='Foto tidak dapat dibuka. Coba berkas lain.'};probe.src=next});
+      remove.addEventListener('click',()=>{if(photoURL)URL.revokeObjectURL(photoURL);photoURL=null;image.hidden=true;image.removeAttribute('src');empty.hidden=false;input.value='';remove.disabled=true;change.textContent='Unggah foto';change.setAttribute('aria-label',`Unggah foto kenangan ${i}`);status.textContent=`Foto kenangan ${i} dihapus.`;change.focus()});
+    }
+    const specialGrid=document.getElementById('special-grid');
+    const specialPhotos=[
+      {src:'_assets/MAHc4EzM9Uw/1',alt:'Pasangan menaiki ATV merah di tepi pantai'},
+      {src:'_assets/MAHc4AwdJMo/1',alt:'Pasangan berdiri bersama mengenakan busana formal bermotif batik dan hijab hijau'},
+      {src:'_assets/MAHc4EP2RD4/1',alt:'Pasangan bergandengan tangan di atas karpet merah di sebuah acara'},
+      {src:'_assets/MAHc4AnZwbk/1',alt:'Swafoto pasangan memakai topi di dalam toko'},
+      {src:'_assets/MAHc4BikgTU/1',alt:'Swafoto dekat pasangan dengan ekspresi ceria'}
+    ];
+    for(let i=1;i<=5;i++){
+      const frame=document.createElement('figure');frame.className='special-frame canva-card';
+      frame.innerHTML=`<div class="special-photo canva-panel"><div class="special-empty" id="special-empty-${i}"><i data-lucide="image-plus" aria-hidden="true"></i><span>Foto momen ${i}</span></div><img id="special-image-${i}" class="canva-image" alt="Foto momen spesial ${i} yang diunggah" loading="lazy" hidden></div><figcaption class="canva-text">Momen ${i}</figcaption><input id="special-upload-${i}" class="special-upload canva-input" type="file" accept="image/*" aria-label="Pilih foto momen spesial ${i}" tabindex="-1"><div class="special-actions"><button id="special-change-${i}" class="canva-button" type="button" aria-label="Unggah foto momen spesial ${i}">Unggah foto</button><button id="special-remove-${i}" class="canva-button" type="button" aria-label="Hapus foto momen spesial ${i}" disabled>Hapus</button></div><p id="special-status-${i}" class="special-status canva-text" role="status" aria-live="polite"></p>`;
+      specialGrid.appendChild(frame);
+      const input=frame.querySelector('input'),image=frame.querySelector('img'),empty=frame.querySelector('.special-empty'),change=frame.querySelector(`#special-change-${i}`),remove=frame.querySelector(`#special-remove-${i}`),status=frame.querySelector('.special-status');let photoURL=null;
+      const initialPhoto=specialPhotos[i-1];
+      if(initialPhoto){image.src=initialPhoto.src;image.alt=initialPhoto.alt;image.hidden=false;empty.hidden=true;remove.disabled=false;change.textContent='Ganti foto';change.setAttribute('aria-label',`Ganti foto momen spesial ${i}`);}
+      change.addEventListener('click',()=>input.click());
+      input.addEventListener('change',()=>{const file=input.files?.[0];if(!file)return;if(!file.type.startsWith('image/')){status.textContent='Pilih berkas gambar yang valid.';input.value='';return}const next=URL.createObjectURL(file),probe=new Image();probe.onload=()=>{if(photoURL)URL.revokeObjectURL(photoURL);photoURL=next;image.src=next;image.hidden=false;empty.hidden=true;remove.disabled=false;change.textContent='Ganti foto';change.setAttribute('aria-label',`Ganti foto momen spesial ${i}`);status.textContent=`Foto momen spesial ${i} berhasil ditampilkan.`};probe.onerror=()=>{URL.revokeObjectURL(next);input.value='';status.textContent='Foto tidak dapat dibuka. Coba berkas lain.'};probe.src=next});
+      remove.addEventListener('click',()=>{if(photoURL)URL.revokeObjectURL(photoURL);photoURL=null;image.hidden=true;image.removeAttribute('src');empty.hidden=false;input.value='';remove.disabled=true;change.textContent='Unggah foto';change.setAttribute('aria-label',`Unggah foto momen spesial ${i}`);status.textContent=`Foto momen spesial ${i} dihapus.`;change.focus()});
+    }
+    const scratchInput=document.getElementById('scratch-upload'), scratchCanvas=document.getElementById('scratch-canvas'), scratchImage=document.getElementById('scratch-photo'), scratchFrame=document.getElementById('scratch-frame'), scratchStatus=document.getElementById('scratch-status');
+    const scratchChange=document.getElementById('scratch-change'), scratchReset=document.getElementById('scratch-reset'), scratchRemove=document.getElementById('scratch-remove');
+    let scratchURL='_assets/MAHc3_jEWdI/1', scratching=false, scratchStarted=false, keyboardX=0, keyboardY=0;
+    scratchChange.textContent='Ganti foto';scratchReset.disabled=false;scratchRemove.disabled=false;scratchStatus.textContent='Foto siap. Usap kertas atau gunakan tombol panah pada area foto.';
+    function coverScratch(){const rect=scratchCanvas.getBoundingClientRect(), ratio=window.devicePixelRatio||1; scratchCanvas.width=Math.max(1,Math.round(rect.width*ratio));scratchCanvas.height=Math.max(1,Math.round(rect.height*ratio));const ctx=scratchCanvas.getContext('2d');ctx.fillStyle='#f8eee4';ctx.fillRect(0,0,scratchCanvas.width,scratchCanvas.height);ctx.fillStyle='#a56d7d';ctx.textAlign='center';ctx.font=`italic ${Math.max(16,24*ratio)}px Georgia`;ctx.fillText('hapus aku perlahan ♡',scratchCanvas.width/2,scratchCanvas.height/2);scratchFrame.classList.remove('revealing');scratchStarted=false;keyboardX=scratchCanvas.width/2;keyboardY=scratchCanvas.height/2;}
+    function eraseScratch(x,y){if(!scratchURL)return;const ctx=scratchCanvas.getContext('2d');ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(x,y,Math.max(18,scratchCanvas.width*.065),0,Math.PI*2);ctx.fill();ctx.globalCompositeOperation='source-over';if(!scratchStarted){scratchStarted=true;scratchFrame.classList.add('revealing');scratchStatus.textContent='Kenangan mulai terlihat. Terus usap kertas untuk membuka foto.';}}
+    function eraseAtPointer(event){const r=scratchCanvas.getBoundingClientRect();eraseScratch((event.clientX-r.left)*scratchCanvas.width/r.width,(event.clientY-r.top)*scratchCanvas.height/r.height);}
+    scratchCanvas.addEventListener('pointerdown',e=>{if(!scratchURL)return;scratching=true;scratchCanvas.setPointerCapture(e.pointerId);eraseAtPointer(e)});
+    scratchCanvas.addEventListener('pointermove',e=>{if(scratching)eraseAtPointer(e)});
+    ['pointerup','pointercancel'].forEach(name=>scratchCanvas.addEventListener(name,()=>scratching=false));
+    scratchCanvas.addEventListener('keydown',e=>{const move={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];if(!move||!scratchURL)return;e.preventDefault();keyboardX=Math.max(0,Math.min(scratchCanvas.width,keyboardX+move[0]*scratchCanvas.width*.055));keyboardY=Math.max(0,Math.min(scratchCanvas.height,keyboardY+move[1]*scratchCanvas.height*.075));eraseScratch(keyboardX,keyboardY)});
+    scratchChange.addEventListener('click',()=>scratchInput.click());
+    scratchInput.addEventListener('change',()=>{const file=scratchInput.files?.[0];if(!file)return;if(!file.type.startsWith('image/')){scratchStatus.textContent='Pilih berkas gambar yang valid.';scratchInput.value='';return}const next=URL.createObjectURL(file);const probe=new Image();probe.onload=()=>{if(scratchURL)URL.revokeObjectURL(scratchURL);scratchURL=next;scratchImage.src=next;scratchImage.hidden=false;document.getElementById('scratch-empty').hidden=true;scratchChange.textContent='Ganti foto';scratchReset.disabled=false;scratchRemove.disabled=false;coverScratch();scratchStatus.textContent='Foto siap. Usap kertas atau gunakan tombol panah pada area foto.'};probe.onerror=()=>{URL.revokeObjectURL(next);scratchStatus.textContent='Foto tidak dapat dibuka. Coba berkas lain.'};probe.src=next});
+    scratchReset.addEventListener('click',()=>{coverScratch();scratchStatus.textContent='Lapisan kertas dipulihkan. Usap lagi untuk melihat foto.';scratchCanvas.focus()});
+    scratchRemove.addEventListener('click',()=>{if(scratchURL)URL.revokeObjectURL(scratchURL);scratchURL=null;scratchImage.hidden=true;scratchImage.removeAttribute('src');document.getElementById('scratch-empty').hidden=false;scratchInput.value='';scratchChange.textContent='Unggah foto';scratchReset.disabled=true;scratchRemove.disabled=true;coverScratch();scratchStatus.textContent='Foto dihapus.';scratchChange.focus()});
+    window.addEventListener('resize',()=>{if(scratchURL)coverScratch()});
+    const youtubeInput=document.getElementById('keepsake-youtube'),youtubePreview=document.getElementById('youtube-preview'),youtubeStatus=document.getElementById('keepsake-video-status');
+    document.getElementById('keepsake-load').addEventListener('click',()=>{let id='';try{const url=new URL(youtubeInput.value.trim());const host=url.hostname.toLowerCase().replace(/^www\./,'');if(host==='youtu.be')id=url.pathname.split('/')[1]||'';else if(host==='youtube.com'||host==='m.youtube.com'||host==='youtube-nocookie.com'){id=url.pathname==='/watch'?url.searchParams.get('v')||'':(url.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)/)||[])[1]||''}}catch(e){}if(!/^[A-Za-z0-9_-]{11}$/.test(id)){youtubeStatus.textContent='Link tidak valid. Tempel link video YouTube yang lengkap.';return}const link=document.createElement('a');link.href=`https://www.youtube.com/watch?v=${id}`;link.target='_blank';link.rel='noopener noreferrer';link.className='canva-link';link.textContent='▶ Putar di YouTube';link.setAttribute('aria-label','Putar video di YouTube, buka tab baru');const thumb=document.createElement('img');thumb.id='keepsake-youtube-thumbnail';thumb.className='canva-image';thumb.src=`https://img.youtube.com/vi/${id}/hqdefault.jpg`;thumb.alt='Pratinjau video YouTube pilihan';thumb.loading='lazy';thumb.onerror=()=>{thumb.remove();youtubeStatus.textContent='Pratinjau video tidak dapat dimuat. Coba buka video melalui tombol YouTube; video mungkin tidak tersedia.'};youtubePreview.replaceChildren(thumb,link);youtubeStatus.textContent='Pratinjau siap. Pemutaran dibuka di tab YouTube baru; jika video tidak tersedia, coba link lain.'});
+    coverScratch();
+    const decemberGrid = document.getElementById('december-grid');
+    const calendarSelection = document.getElementById('calendar-selection');
+    ['Sen', 'Sel', 'Rab', 'Kam', 'Jum', 'Sab', 'Min'].forEach(label => {
+      const heading = document.createElement('span');
+      heading.className = 'calendar-weekday'; heading.textContent = label;
+      decemberGrid.appendChild(heading);
+    });
+    const leadingDay = document.createElement('span');
+    leadingDay.className = 'calendar-blank'; leadingDay.setAttribute('aria-hidden', 'true');
+    decemberGrid.appendChild(leadingDay);
+    for (let day = 1; day <= 31; day++) {
+      const button = document.createElement('button');
+      button.type = 'button'; button.className = 'calendar-day canva-button';
+      button.dataset.day = String(day); button.textContent = String(day);
+      button.setAttribute('aria-label', `${day} Desember 2026${day === 6 ? ', tanggal utama ditandai hati' : ''}`);
+      button.setAttribute('aria-pressed', String(day === 6));
+      button.addEventListener('click', () => {
+        decemberGrid.querySelector('[aria-pressed="true"]').setAttribute('aria-pressed', 'false');
+        button.setAttribute('aria-pressed', 'true');
+        calendarSelection.textContent = day === 6 ? '♥ 6 Desember 2026 · hari istimewamu' : `${day} Desember 2026 · kenangan yang dipilih`;
+      });
+      decemberGrid.appendChild(button);
+    }
+    for (let i = 1; i <= 3; i++) {
+      const input = document.getElementById(`memory-upload-${i}`);
+      const image = document.getElementById(`memory-image-${i}`);
+      const empty = document.getElementById(`memory-empty-${i}`);
+      const change = document.getElementById(`memory-change-${i}`);
+      const remove = document.getElementById(`memory-remove-${i}`);
+      const status = document.getElementById(`memory-status-${i}`);
+      remove.disabled = !image.hasAttribute('src');
+      let photoURL = null;
+      change.addEventListener('click', () => input.click());
+      input.addEventListener('change', () => {
+        const file = input.files?.[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) { status.textContent = 'Pilih berkas gambar yang valid.'; input.value = ''; return; }
+        const nextURL = URL.createObjectURL(file);
+        image.onload = () => {
+          if (photoURL) URL.revokeObjectURL(photoURL);
+          photoURL = nextURL; image.hidden = false; empty.hidden = true;
+          remove.disabled = false; change.textContent = 'Ganti foto'; change.setAttribute('aria-label', `Ganti foto pasangan ke-${i}`);
+          status.textContent = `Foto pasangan ke-${i} berhasil ditampilkan.`;
+        };
+        image.onerror = () => { URL.revokeObjectURL(nextURL); status.textContent = 'Gambar tidak dapat dibuka. Coba berkas lain.'; input.value = ''; };
+        image.src = nextURL;
+      });
+      remove.addEventListener('click', () => {
+        image.hidden = true; image.removeAttribute('src'); empty.hidden = false;
+        if (photoURL) URL.revokeObjectURL(photoURL);
+        photoURL = null; input.value = ''; remove.disabled = true; change.textContent = 'Unggah foto';
+        change.setAttribute('aria-label', `Unggah foto pasangan ke-${i}`);
+        status.textContent = `Foto pasangan ke-${i} dihapus.`; change.focus();
+      });
+    }
+    const locketSlide = document.getElementById('kalung');
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const petals = document.getElementById('rising-petals');
+      for (let i = 0; i < 19; i++) {
+        const petal = document.createElement('span');
+        petal.style.cssText = `--left:${(i * 43 + 11) % 100}%;--size:${15 + i % 5 * 5}px;--duration:${7 + i % 6}s;--delay:${-i * .75}s;--drift:${(i % 2 ? 1 : -1) * (35 + i % 5 * 18)}px`;
+        petals.appendChild(petal);
+      }
+      new IntersectionObserver(entries => {
+        locketSlide.classList.toggle('petals-active', entries[0].isIntersecting);
+      }, {threshold:.15}).observe(locketSlide);
+    }
+    for (let i = 1; i <= 2; i++) {
+      const input = document.getElementById(`locket-upload-${i}`);
+      const image = document.getElementById(`locket-image-${i}`);
+      const placeholder = document.getElementById(`locket-placeholder-${i}`);
+      const change = document.getElementById(`locket-change-${i}`);
+      const remove = document.getElementById(`locket-remove-${i}`);
+      const status = document.getElementById(`locket-status-${i}`);
+      let objectURL = null;
+      change.addEventListener('click', () => input.click());
+      input.addEventListener('change', () => {
+        const file = input.files?.[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) { status.textContent = 'Pilih berkas gambar yang valid.'; input.value = ''; return; }
+        const nextURL = URL.createObjectURL(file);
+        image.onload = () => { if (objectURL) URL.revokeObjectURL(objectURL); objectURL = nextURL; image.hidden = false; placeholder.hidden = true; remove.disabled = false; change.textContent = 'Ganti foto'; status.textContent = `Foto kalung hati ${i} berhasil ditampilkan.`; };
+        image.onerror = () => { URL.revokeObjectURL(nextURL); status.textContent = 'Gambar tidak dapat dibuka. Coba berkas lain.'; input.value = ''; };
+        image.src = nextURL;
+      });
+      remove.addEventListener('click', () => {
+        image.hidden = true; image.removeAttribute('src'); placeholder.hidden = false;
+        if (objectURL) URL.revokeObjectURL(objectURL);
+        objectURL = null; input.value = ''; remove.disabled = true; change.textContent = 'Unggah foto'; status.textContent = `Foto kalung hati ${i} dihapus.`;
+        change.focus();
+      });
+    }
+    const opening = document.getElementById('opening');
+    const page = document.getElementById('page');
+    const scene = document.getElementById('flower-scene');
+    const letterButton = document.getElementById('open-letter');
+    const continueButton = document.getElementById('continue-letter');
+    const anniversarySlide = document.getElementById('anniversary-slide');
+    const heartButton = document.getElementById('heart-button');
+    const skipButton = document.getElementById('skip-intro');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const flowerPositions = [
+      [-7,-8,260,'35% 35%'],[16,-12,210,'80% 40%'],[40,-8,255,'55% 70%'],[68,-10,230,'10% 60%'],[88,-7,230,'70% 20%'],
+      [-10,24,240,'75% 65%'],[8,19,205,'20% 20%'],[27,24,260,'55% 30%'],[51,18,220,'90% 75%'],[72,24,275,'25% 70%'],[94,22,210,'50% 45%'],
+      [-5,50,260,'35% 80%'],[17,53,220,'75% 20%'],[37,48,275,'12% 60%'],[60,53,215,'60% 15%'],[80,52,255,'90% 40%'],
+      [-8,76,225,'40% 35%'],[12,78,260,'80% 80%'],[35,75,225,'25% 25%'],[55,80,265,'55% 60%'],[78,77,235,'10% 75%'],[93,75,215,'70% 30%']
+    ];
+    flowerPositions.forEach(([x,y,size,crop],i) => {
+      const piece = document.createElement('span');
+      piece.className = 'flower-piece';
+      piece.style.cssText = `--x:${x}%;--y:${y}%;--size:clamp(${Math.round(size*.55)}px,${Math.round(size/7)}vw,${size}px);--crop:${crop};--zoom:${size*2}px;--speed:${5+i%5}s;--delay:${-i*.3}s;--fall-delay:${(i%7)*.105}s;--drift:${(i%2 ? 1 : -1)*(20+i%5*15)}px`;
+      scene.appendChild(piece);
+    });
+    function showEnvelope(){
+      if(opening.classList.contains('cleared')) return;
+      opening.classList.add('cleared');
+      scene.hidden = true;
+      skipButton.hidden = true;
+      document.getElementById('envelope-stage').removeAttribute('aria-hidden');
+      letterButton.removeAttribute('tabindex');
+      continueButton.removeAttribute('tabindex');
+      letterButton.focus({preventScroll:true});
+    }
+    function revealLetter(immediate=false){
+      if(!anniversarySlide.hidden || !page.hidden) return;
+      if(immediate || reducedMotion){finishLetter();return;}
+      opening.classList.add('unsealing');
+      letterButton.disabled = true;
+      continueButton.disabled = true;
+      setTimeout(finishLetter,850);
+    }
+    function finishLetter(){
+      opening.hidden = true;
+      anniversarySlide.hidden = false;
+      window.scrollTo(0,0);
+      document.getElementById('anniversary-title').focus({preventScroll:true});
+    }
+    function revealMessage(){
+      if(!page.hidden) return;
+      heartButton.disabled = true;
+      heartButton.classList.add('loved');
+      setTimeout(() => {
+        anniversarySlide.hidden = true;
+        page.hidden = false;
+        window.scrollTo(0,0);
+        const title = document.getElementById('hero-title');
+        title.setAttribute('tabindex','-1');
+        title.focus({preventScroll:true});
+      }, reducedMotion ? 0 : 650);
+    }
+    function startFlowers(){
+      if(opening.classList.contains('falling')) return;
+      opening.classList.add('falling');
+      document.getElementById('flower-cover').disabled = true;
+      setTimeout(showEnvelope,reducedMotion ? 20 : 2350);
+    }
+    document.getElementById('flower-cover').addEventListener('click',startFlowers);
+    scene.addEventListener('click',startFlowers);
+    skipButton.addEventListener('click',showEnvelope);
+    letterButton.addEventListener('click',()=>revealLetter());
+    continueButton.addEventListener('click',()=>revealLetter());
+    heartButton.addEventListener('click',revealMessage);
+    function addPhotoPlaceholders(containerId, count, description) {
+      const container = document.getElementById(containerId);
+      for (let i = 1; i <= count; i++) {
+        const card = document.createElement('article');
+        card.className = 'photo-card canva-card';
+        const box = document.createElement('div');
+        box.className = 'media-box canva-panel';
+        box.setAttribute('role', 'img');
+        box.setAttribute('aria-label', `Placeholder foto ${description} ${i}; belum ada foto yang dipasang`);
+        box.innerHTML = '<i data-lucide="image" aria-hidden="true"></i>';
+        const label = document.createElement('strong');
+        label.textContent = `Tempatkan foto ${i} di sini`;
+        if (!(containerId === 'portrait-photos' && (i === 5 || i === 6))) box.appendChild(label);
+        const caption = document.createElement('p');
+        caption.className = 'canva-text';
+        caption.textContent = `Foto ${description} ${i}`;
+        card.append(box, caption);
+        container.appendChild(card);
+      }
+    }
+    const flowerPhotos = [
+      {src:'_assets/MAHc3sSdR5s/1', alt:'Perempuan berjilbab hitam memegang buket bunga besar berwarna merah muda dan merah'},
+      {src:'_assets/MAHc3qJu64o/1', alt:'Pasangan tersenyum sambil memegang buket bunga di depan toko bunga'}
+    ];
+    const flowerGallery = document.getElementById('flower-photos');
+    flowerPhotos.forEach((photo, index) => {
+      const card = document.createElement('article');
+      card.className = 'photo-card canva-card';
+      const box = document.createElement('div');
+      box.className = 'media-box canva-panel';
+      const image = document.createElement('img');
+      image.id = `flower-photo-${index + 1}`;
+      image.className = 'canva-image';
+      image.src = photo.src;
+      image.alt = photo.alt;
+      image.loading = 'lazy';
+      const caption = document.createElement('p');
+      caption.className = 'canva-text';
+      caption.textContent = `Foto bunga ${index + 1}`;
+      box.appendChild(image);
+      card.append(box, caption);
+      flowerGallery.appendChild(card);
+    });
+    addPhotoPlaceholders('ring-photos', 2, 'pernikahan');
+    const weddingPhotoOneBox = document.querySelector('#ring-photos .photo-card:first-child .media-box');
+    weddingPhotoOneBox.removeAttribute('role');
+    weddingPhotoOneBox.removeAttribute('aria-label');
+    weddingPhotoOneBox.replaceChildren();
+    const weddingPhotoOne = document.createElement('img');
+    weddingPhotoOne.id = 'wedding-photo-1';
+    weddingPhotoOne.className = 'canva-image';
+    weddingPhotoOne.src = '_assets/MAHc3r9OxIY/1';
+    weddingPhotoOne.alt = 'Pengantin perempuan berpakaian adat merah dengan hiasan kepala emas bersama dua pendamping';
+    weddingPhotoOne.loading = 'lazy';
+    weddingPhotoOneBox.appendChild(weddingPhotoOne);
+    const weddingPhotoTwoBox = document.querySelector('#ring-photos .photo-card:nth-child(2) .media-box');
+    weddingPhotoTwoBox.removeAttribute('role');
+    weddingPhotoTwoBox.removeAttribute('aria-label');
+    weddingPhotoTwoBox.replaceChildren();
+    const weddingPhotoTwo = document.createElement('img');
+    weddingPhotoTwo.id = 'wedding-photo-2';
+    weddingPhotoTwo.className = 'canva-image';
+    weddingPhotoTwo.src = '_assets/MAHc3s985SE/1';
+    weddingPhotoTwo.alt = 'Pasangan pengantin mengenakan pakaian adat merah dalam prosesi pernikahan';
+    weddingPhotoTwo.loading = 'lazy';
+    weddingPhotoTwoBox.appendChild(weddingPhotoTwo);
+    addPhotoPlaceholders('portrait-photos', 6, 'kenangan');
+    const portraitPhotoFiveBox = document.querySelector('#portrait-photos .photo-card:nth-child(5) .media-box');
+    portraitPhotoFiveBox.removeAttribute('role');
+    portraitPhotoFiveBox.removeAttribute('aria-label');
+    const portraitPhotoFive = document.createElement('img');
+    portraitPhotoFive.id = 'portrait-photo-5';
+    portraitPhotoFive.className = 'canva-image';
+    portraitPhotoFive.src = '_assets/MAHc3qCUHEQ/1';
+    portraitPhotoFive.alt = 'Foto kenangan pasangan kelima';
+    portraitPhotoFive.loading = 'lazy';
+    portraitPhotoFiveBox.replaceChildren(portraitPhotoFive);
+    const portraitPhotoSixBox = document.querySelector('#portrait-photos .photo-card:nth-child(6) .media-box');
+    portraitPhotoSixBox.removeAttribute('role');
+    portraitPhotoSixBox.removeAttribute('aria-label');
+    const portraitPhotoSix = document.createElement('img');
+    portraitPhotoSix.id = 'portrait-photo-6';
+    portraitPhotoSix.className = 'canva-image';
+    portraitPhotoSix.src = '_assets/MAHc3sTeEAA/1';
+    portraitPhotoSix.alt = 'Foto kenangan pasangan keenam';
+    portraitPhotoSix.loading = 'lazy';
+    portraitPhotoSixBox.replaceChildren(portraitPhotoSix);
+    const portraitPhotos = [
+      {src:'_assets/MAHc3ksTDmU/1', alt:'Pasangan berpose di luar ruangan, mengenakan topi dan jilbab merah muda'},
+      {src:'_assets/MAHc3vU1TcY/1', alt:'Pasangan berpose sambil memegang sepiring sushi'},
+      {src:'_assets/MAHc3ghK7Mo/1', alt:'Pasangan berpose di tepi laut'},
+      {src:'_assets/MAHc3ivttjM/1', alt:'Pasangan berpose di malam hari dengan pohon palem bercahaya'}
+    ];
+    portraitPhotos.forEach((photo, index) => {
+      const box = document.querySelector(`#portrait-photos .photo-card:nth-child(${index + 1}) .media-box`);
+      box.removeAttribute('role');
+      box.removeAttribute('aria-label');
+      const image = document.createElement('img');
+      image.id = `portrait-photo-${index + 1}`;
+      image.className = 'canva-image';
+      image.src = photo.src;
+      image.alt = photo.alt;
+      image.loading = 'lazy';
+      box.replaceChildren(image);
+    });
+    [['bunga','flower-photos','bunga'],['cincin','ring-photos','pernikahan'],['potret','portrait-photos','kenangan']].forEach(([sectionId,galleryId,description]) => {
+      const section = document.getElementById(sectionId);
+      const box = section.querySelector('.video-box');
+      const originalNodes = Array.from(box.childNodes);
+      const originalLabel = box.getAttribute('aria-label');
+      const video = document.createElement('video');
+      video.id = `${sectionId}-uploaded-video`;
+      video.className = 'canva-video';
+      video.controls = true;
+      video.playsInline = true;
+      video.setAttribute('aria-label', `Video ${description} pilihanmu`);
+      const videoControls = document.createElement('div');
+      videoControls.className = 'detail-upload-actions';
+      videoControls.innerHTML = `<input id="${sectionId}-video-upload" class="detail-file-input canva-input" type="file" accept="video/*" aria-label="Pilih video ${description}"><button id="${sectionId}-video-change" class="canva-button" type="button">Unggah video</button><button id="${sectionId}-video-reset" class="canva-button" type="button" disabled>Hapus video</button><p id="${sectionId}-video-status" class="detail-upload-status canva-text" role="status" aria-live="polite">Pilih video dari perangkatmu untuk mengisi ruang ini.</p>`;
+      box.after(videoControls);
+      const videoInput = videoControls.querySelector('input');
+      const videoChange = videoControls.querySelector('button');
+      const videoReset = videoControls.querySelectorAll('button')[1];
+      const videoStatus = videoControls.querySelector('[role="status"]');
+      let videoURL = null;
+      videoChange.addEventListener('click', () => videoInput.click());
+      videoInput.addEventListener('change', () => {
+        const file = videoInput.files?.[0];
+        if (!file) return;
+        if (!file.type.startsWith('video/')) { videoStatus.textContent = 'Pilih berkas video yang valid.'; videoInput.value = ''; return; }
+        const next = URL.createObjectURL(file);
+        const probe = document.createElement('video');
+        probe.preload = 'metadata';
+        probe.onloadedmetadata = () => {
+          probe.removeAttribute('src'); probe.load();
+          video.pause(); video.removeAttribute('src'); video.load();
+          if (videoURL) URL.revokeObjectURL(videoURL);
+          videoURL = next; video.src = next;
+          box.replaceChildren(video); box.removeAttribute('role'); box.removeAttribute('aria-label');
+          videoReset.disabled = false; videoChange.textContent = 'Ganti video';
+          videoStatus.textContent = `Video “${file.name}” siap diputar di sini.`;
+        };
+        probe.onerror = () => { URL.revokeObjectURL(next); videoInput.value = ''; videoStatus.textContent = 'Video tidak dapat dibuka. Coba berkas lain.'; };
+        probe.src = next;
+      });
+      videoReset.addEventListener('click', () => {
+        video.pause(); video.removeAttribute('src'); video.load();
+        if (videoURL) URL.revokeObjectURL(videoURL);
+        videoURL = null; videoInput.value = ''; box.replaceChildren(...originalNodes);
+        box.setAttribute('role','img'); box.setAttribute('aria-label',originalLabel);
+        videoReset.disabled = true; videoChange.textContent = 'Unggah video';
+        videoStatus.textContent = 'Video dihapus. Ruang video siap diisi kembali.';
+        videoChange.focus();
+      });
+      document.querySelectorAll(`#${galleryId} .photo-card`).forEach((card,index) => {
+        const image = card.querySelector('img');
+        const photoBox = card.querySelector('.media-box');
+        const initialSrc = image?.getAttribute('src');
+        const initialAlt = image?.alt;
+        const initialNodes = Array.from(photoBox.childNodes);
+        const initialRole = photoBox.getAttribute('role');
+        const initialAria = photoBox.getAttribute('aria-label');
+        const number = index + 1;
+        const controls = document.createElement('div');
+        controls.className = 'detail-photo-actions';
+        controls.innerHTML = `<input id="${sectionId}-photo-upload-${number}" class="detail-file-input canva-input" type="file" accept="image/*" aria-label="Pilih foto ${description} ${number}"><button id="${sectionId}-photo-change-${number}" class="canva-button" type="button">Unggah / ganti foto</button><button id="${sectionId}-photo-reset-${number}" class="canva-button" type="button" disabled>Kembalikan foto</button><p id="${sectionId}-photo-status-${number}" class="detail-upload-status canva-text" role="status" aria-live="polite"></p>`;
+        card.appendChild(controls);
+        const input = controls.querySelector('input');
+        const change = controls.querySelector('button');
+        const reset = controls.querySelectorAll('button')[1];
+        const status = controls.querySelector('[role="status"]');
+        let currentURL = null;
+        change.addEventListener('click', () => input.click());
+        input.addEventListener('change', () => {
+          const file = input.files?.[0];
+          if (!file) return;
+          if (!file.type.startsWith('image/')) { status.textContent = 'Pilih berkas foto yang valid.'; input.value = ''; return; }
+          const next = URL.createObjectURL(file);
+          const probe = new Image();
+          probe.onload = () => {
+            if (currentURL) URL.revokeObjectURL(currentURL);
+            currentURL = next;
+            if (image) { image.src = next; image.alt = `Foto ${description} ${number}: ${file.name}`; }
+            else {
+              const uploaded = document.createElement('img');
+              uploaded.id = `${sectionId}-uploaded-photo-${number}`;
+              uploaded.className = 'canva-image'; uploaded.src = next;
+              uploaded.alt = `Foto ${description} ${number}: ${file.name}`; uploaded.loading = 'lazy';
+              photoBox.replaceChildren(uploaded);
+              photoBox.removeAttribute('role'); photoBox.removeAttribute('aria-label');
+            }
+            reset.disabled = false;
+            status.textContent = `Foto ${number} berhasil ditampilkan.`;
+          };
+          probe.onerror = () => { URL.revokeObjectURL(next); input.value = ''; status.textContent = 'Foto tidak dapat dibuka. Coba berkas lain.'; };
+          probe.src = next;
+        });
+        reset.addEventListener('click', () => {
+          if (image) { image.src = initialSrc; image.alt = initialAlt; }
+          else { photoBox.replaceChildren(...initialNodes); if (initialRole) photoBox.setAttribute('role', initialRole); if (initialAria) photoBox.setAttribute('aria-label', initialAria); }
+          if (currentURL) URL.revokeObjectURL(currentURL);
+          currentURL = null; input.value = ''; reset.disabled = true;
+          status.textContent = initialSrc ? 'Foto asli dikembalikan.' : 'Foto dihapus. Ruang foto siap diisi kembali.';
+          change.focus();
+        });
+      });
+    });
+    const birthVideo = document.getElementById('birth-video');
+    const birthVideoInput = document.getElementById('birth-video-input');
+    const birthVideoStatus = document.getElementById('birth-video-status');
+    const birthVideoRemove = document.getElementById('birth-video-remove');
+    let birthVideoURL = null;
+    birthVideoInput.addEventListener('change', () => {
+      const file = birthVideoInput.files?.[0];
+      if (!file) return;
+      if (!file.type.startsWith('video/')) { birthVideoStatus.textContent = 'Pilih berkas video yang valid.'; birthVideoInput.value = ''; return; }
+      birthVideo.pause();
+      if (birthVideoURL) URL.revokeObjectURL(birthVideoURL);
+      birthVideoURL = URL.createObjectURL(file);
+      birthVideo.src = birthVideoURL;
+      birthVideo.hidden = false;
+      document.getElementById('birth-video-empty').hidden = true;
+      birthVideoRemove.disabled = false;
+      birthVideoStatus.textContent = `Video “${file.name}” siap diputar.`;
+    });
+    birthVideo.addEventListener('error', () => { birthVideoStatus.textContent = 'Video tidak dapat diputar. Coba berkas lain.'; });
+    birthVideoRemove.addEventListener('click', () => {
+      birthVideo.pause(); birthVideo.removeAttribute('src'); birthVideo.load(); birthVideo.hidden = true;
+      document.getElementById('birth-video-empty').hidden = false;
+      if (birthVideoURL) URL.revokeObjectURL(birthVideoURL);
+      birthVideoURL = null; birthVideoInput.value = ''; birthVideoRemove.disabled = true;
+      birthVideoStatus.textContent = 'Video dihapus.';
+    });
+    for (let i = 1; i <= 2; i++) {
+      const input = document.getElementById(`birth-photo-input-${i}`);
+      const image = document.getElementById(`birth-photo-${i}`);
+      const reset = document.getElementById(`birth-photo-reset-${i}`);
+      const photoStatus = document.getElementById(`birth-photo-status-${i}`);
+      const original = image.getAttribute('src');
+      const originalAlt = image.getAttribute('alt');
+      let photoURL = null;
+      input.addEventListener('change', () => {
+        const file = input.files?.[0];
+        if (!file) return;
+        if (!file.type.startsWith('image/')) { photoStatus.textContent = 'Pilih berkas foto yang valid.'; input.value = ''; return; }
+        const nextURL = URL.createObjectURL(file);
+        const testImage = new Image();
+        testImage.onload = () => {
+          if (photoURL) URL.revokeObjectURL(photoURL);
+          photoURL = nextURL; image.src = nextURL; image.alt = `Foto hadiah istimewa ${i}: ${file.name}`;
+          reset.disabled = false; photoStatus.textContent = `Foto ${i} berhasil ditampilkan.`;
+        };
+        testImage.onerror = () => { URL.revokeObjectURL(nextURL); input.value = ''; photoStatus.textContent = 'Foto tidak dapat dibuka. Coba berkas lain.'; };
+        testImage.src = nextURL;
+      });
+      reset.addEventListener('click', () => {
+        image.src = original;
+        image.alt = originalAlt;
+        if (photoURL) URL.revokeObjectURL(photoURL);
+        photoURL = null; input.value = ''; reset.disabled = true; photoStatus.textContent = `Foto ${i} dikembalikan.`;
+      });
+    }
+    const audio = document.getElementById('music-audio');
+    const upload = document.getElementById('music-upload');
+    const play = document.getElementById('music-play');
+    const progress = document.getElementById('music-progress');
+    const vinyl = document.getElementById('vinyl');
+    const status = document.getElementById('music-status');
+    let audioURL = null;
+    const formatTime = seconds => Number.isFinite(seconds) ? `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2,'0')}` : '0:00';
+    function syncPlayer(){
+      const playing = !audio.paused && !audio.ended;
+      vinyl.classList.toggle('is-playing', playing);
+      vinyl.setAttribute('aria-label', playing ? 'Piringan hitam berputar' : 'Piringan hitam berhenti');
+      play.setAttribute('aria-label', playing ? 'Jeda lagu' : 'Putar lagu');
+      play.innerHTML = `<i data-lucide="${playing ? 'pause' : 'play'}" aria-hidden="true"></i>`;
+      lucide.createIcons();
+    }
+    upload.addEventListener('change', () => {
+      const file = upload.files && upload.files[0];
+      if (!file) return;
+      if (!file.type.startsWith('audio/')) { status.textContent = 'Pilih berkas audio yang valid.'; return; }
+      audio.pause();
+      if (audioURL) URL.revokeObjectURL(audioURL);
+      audioURL = URL.createObjectURL(file);
+      audio.src = audioURL;
+      audio.load();
+      const parts = file.name.replace(/\.[^.]+$/, '').split(/\s+-\s+/);
+      document.getElementById('track-title').textContent = parts[0] || 'Lagu pilihanmu';
+      document.getElementById('track-artist').textContent = parts.length > 1 ? parts.slice(1).join(' - ') : 'Artis belum diketahui';
+      status.textContent = 'Lagu siap diputar.';
+      play.disabled = false;
+      progress.disabled = true;
+      progress.value = 0;
+      document.getElementById('current-time').textContent = '0:00';
+      document.getElementById('total-time').textContent = '0:00';
+      syncPlayer();
+    });
+    play.addEventListener('click', () => {
+      if (audio.paused) audio.play().catch(() => { status.textContent = 'Audio tidak dapat diputar. Coba berkas lain.'; });
+      else audio.pause();
+    });
+    audio.addEventListener('play', syncPlayer);
+    audio.addEventListener('pause', syncPlayer);
+    audio.addEventListener('ended', syncPlayer);
+    audio.addEventListener('loadedmetadata', () => {
+      const valid = Number.isFinite(audio.duration) && audio.duration > 0;
+      progress.disabled = !valid;
+      document.getElementById('total-time').textContent = formatTime(audio.duration);
+    });
+    audio.addEventListener('timeupdate', () => {
+      document.getElementById('current-time').textContent = formatTime(audio.currentTime);
+      if (Number.isFinite(audio.duration) && audio.duration > 0) progress.value = Math.round(audio.currentTime / audio.duration * 100);
+    });
+    audio.addEventListener('error', () => { status.textContent = 'Berkas audio ini tidak dapat dibuka. Coba berkas lain.'; play.disabled = true; syncPlayer(); });
+    progress.addEventListener('input', () => { if (Number.isFinite(audio.duration)) audio.currentTime = audio.duration * Number(progress.value) / 100; });
+    for (let i = 1; i <= 3; i++) {
+      const input = document.getElementById(`music-photo-${i}`);
+      let photoURL = null;
+      input.addEventListener('change', () => {
+        const file = input.files && input.files[0];
+        if (!file || !file.type.startsWith('image/')) return;
+        if (photoURL) URL.revokeObjectURL(photoURL);
+        photoURL = URL.createObjectURL(file);
+        const label = input.nextElementSibling;
+        label.innerHTML = '';
+        const image = document.createElement('img');
+        image.id = `music-memory-${i}`;
+        image.className = 'canva-image';
+        image.src = photoURL;
+        image.alt = `Foto kenangan ${i} yang dipilih`;
+        image.loading = 'lazy';
+        label.appendChild(image);
+      });
+    }
+    lucide.createIcons();
+  </script>
+ </body>
+</html>
